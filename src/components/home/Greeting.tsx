@@ -1,183 +1,142 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { SITE_CONFIG } from "@/config/site";
 import { greetingWord } from "@/lib/date";
 import { SetupNotice } from "@/components/ui/SetupNotice";
-import { PALETTE, TINTS } from "@/design/tokens";
-import { fetchWeather, interpretWeatherCode, type WeatherIconKind } from "@/lib/weather";
+import { greekCaps } from "@/components/ui/Plate";
+import { HERO_PAINTING, type HeroSky } from "@/design/tokens";
+import { interpretWeatherCode, type WeatherIconKind } from "@/lib/weather";
+import { useHomeWeather } from "@/components/home/useHomeWeather";
+import { WeatherEffect } from "@/components/home/WeatherEffect";
 
-type HeroMood = "sunny-day" | "sunny-night" | "overcast" | "wet";
+/** Which repainting of the rooftop view fits the sky right now. Night wins
+ * over everything (the rain layer still falls over it); otherwise wet
+ * weather, then overcast/fog, then clear. */
+function skyFrom(icon: WeatherIconKind | null, isDay: boolean): HeroSky {
+  if (!isDay) return "night";
+  if (icon === "rain" || icon === "storm" || icon === "snow") return "rain";
+  if (icon === "cloud" || icon === "fog") return "cloudy";
+  if (icon === "sun" || icon === "cloud-sun") return "clear";
+  return "cloudy";
+}
 
-/** `icon`/`isDay` start out null/true (see Greeting's initial state), which
- * already maps to "sunny-day" here - so a slow or failed fetch just leaves
- * the hero on its original look instead of needing a separate loading case. */
-function moodFromWeather(icon: WeatherIconKind | null, isDay: boolean): HeroMood {
-  if (icon === "rain" || icon === "storm" || icon === "snow") return "wet";
-  if (icon === "sun") return isDay ? "sunny-day" : "sunny-night";
-  if (icon === "cloud" || icon === "cloud-sun" || icon === "fog") return "overcast";
-  return "sunny-day";
+const HERO_ALT: Record<HeroSky, string> = {
+  clear: "Ταράτσα στην Αργυρούπολη με θέα τον Υμηττό, καθαρός ουρανός",
+  cloudy: "Ταράτσα στην Αργυρούπολη με θέα τον Υμηττό, συννεφιά",
+  rain: "Ταράτσα στην Αργυρούπολη με θέα τον Υμηττό, βροχή",
+  night: "Ταράτσα στην Αργυρούπολη με θέα τον Υμηττό, νύχτα",
+};
+
+function dateLine(d: Date): string {
+  const weekday = d.toLocaleDateString("el-GR", { weekday: "long" });
+  const dayMonth = d.toLocaleDateString("el-GR", { day: "numeric", month: "long" });
+  return greekCaps(`${weekday} · ${dayMonth}`);
 }
 
 /**
- * The greeting is a small illustrated hero: a warm sky, a sun, rolling
- * Attica hills and a few flowers, all drawn from the shared palette. It's
- * the one deliberately saturated block on the page - everything below it
- * can stay in pale washes without the page reading as plain.
- *
- * The illustration itself tracks live weather (see Greeting below), but
- * "overcast" is a deliberate no-op: product wants cloud/fog days to look
- * exactly like a clear day here, so only sunny-night and wet get a
- * different sky/celestial-body treatment.
+ * Home's opening spread: the painted view from a rooftop in Argyroupoli,
+ * repainted for the real sky over it right now (clear, overcast, rain or
+ * night - see HERO_PAINTING), with the date and the greeting set over the
+ * sky. On a phone the painting is full-bleed under the nav and fades into
+ * the paper; on desktop it stands as a tall plate beside the text (the
+ * parent grid in src/app/page.tsx places the two parts).
  */
-function HeroLandscape({ mood }: { mood: HeroMood }) {
-  const night = mood === "sunny-night";
-  const wet = mood === "wet";
-
-  return (
-    <svg
-      viewBox="0 0 400 150"
-      className="absolute inset-0 h-full w-full"
-      preserveAspectRatio="xMidYMax slice"
-      aria-hidden="true"
-    >
-      {/* sky wash - literal palette hexes; CSS vars don't resolve inside
-          SVG gradient stops in all browsers */}
-      <defs>
-        <linearGradient id="hero-sky" x1="0" y1="0" x2="0" y2="1">
-          {night ? (
-            <>
-              <stop offset="0%" stopColor={PALETTE.sky} />
-              <stop offset="55%" stopColor={PALETTE.skyDeep} />
-              <stop offset="100%" stopColor={PALETTE.outline} />
-            </>
-          ) : wet ? (
-            <>
-              <stop offset="0%" stopColor={TINTS.sky} />
-              <stop offset="55%" stopColor={TINTS.lavender} />
-              <stop offset="100%" stopColor={TINTS.sky} />
-            </>
-          ) : (
-            <>
-              <stop offset="0%" stopColor={TINTS.sun} />
-              <stop offset="55%" stopColor={TINTS.terracotta} />
-              <stop offset="100%" stopColor={TINTS.blossom} />
-            </>
-          )}
-        </linearGradient>
-      </defs>
-      <rect width="400" height="150" fill="url(#hero-sky)" />
-      {/* wet's pale sky tints alone still read as "a bit sunny" under rain -
-          one more wash of an existing token, not a new color, mutes them */}
-      {wet && <rect width="400" height="150" fill={PALETTE.skyDeep} opacity="0.15" />}
-
-      {/* sun / moon - hidden entirely when wet, since WeatherEffect already
-          paints rain/snow/storm-flash on top and a bright disc underneath
-          would fight it */}
-      {!wet &&
-        (night ? (
-          <>
-            <circle cx="330" cy="42" r="34" fill={TINTS.sun} opacity="0.2" />
-            <circle cx="330" cy="42" r="24" fill={TINTS.sun} />
-            {/* offset circle in the sky's own top tone "carves" a crescent -
-                flat-illustration shorthand, no literal shading/gradient */}
-            <circle cx="339" cy="35" r="21" fill={PALETTE.sky} />
-          </>
-        ) : (
-          <>
-            <circle cx="330" cy="42" r="26" fill={PALETTE.sun} />
-            <circle cx="330" cy="42" r="34" fill={PALETTE.sun} opacity="0.25" />
-          </>
-        ))}
-
-      {/* far hill */}
-      <path
-        d="M0 118 Q 90 84 190 108 T 400 100 V150 H0 Z"
-        fill={PALETTE.sage}
-        opacity={night ? 0.85 : 0.75}
-      />
-      {/* near hill */}
-      <path
-        d="M0 138 Q 120 106 240 130 T 400 126 V150 H0 Z"
-        fill={PALETTE.forest}
-        opacity={night ? 1 : 0.85}
-      />
-
-      {/* two little birds, up in the open sky left of the sun - daytime
-          figures, so they're dropped rather than left invisible at night */}
-      {!night && (
-        <>
-          <path
-            d="M232 30 q 5 -6 10 0 q 5 -6 10 0"
-            stroke={PALETTE.clay}
-            strokeWidth="2.5"
-            strokeLinecap="round"
-            fill="none"
-          />
-          <path
-            d="M264 46 q 4 -5 8 0 q 4 -5 8 0"
-            stroke={PALETTE.clay}
-            strokeWidth="2"
-            strokeLinecap="round"
-            fill="none"
-          />
-        </>
-      )}
-
-      {/* flowers on the near hill */}
-      <g strokeLinecap="round">
-        <path d="M58 136 v-12" stroke={PALETTE.forest} strokeWidth="2.5" />
-        <circle cx="58" cy="120" r="5" fill={PALETTE.terracotta} />
-        <circle cx="58" cy="120" r="2" fill={PALETTE.sun} />
-        <path d="M84 142 v-9" stroke={PALETTE.forest} strokeWidth="2.5" />
-        <circle cx="84" cy="129" r="4" fill={PALETTE.blossom} />
-        <circle cx="84" cy="129" r="1.7" fill={PALETTE.sun} />
-        <path d="M36 144 v-7" stroke={PALETTE.forest} strokeWidth="2" />
-        <circle cx="36" cy="133" r="3.4" fill={PALETTE.sun} />
-      </g>
-    </svg>
-  );
-}
-
 export function Greeting() {
   const name = SITE_CONFIG.herName;
-  const [icon, setIcon] = useState<WeatherIconKind | null>(null);
-  const [isDay, setIsDay] = useState(true);
+  const weather = useHomeWeather();
+  const [now, setNow] = useState<Date | null>(null);
 
   useEffect(() => {
-    async function init() {
-      const coords = SITE_CONFIG.homeCoordinates;
-      if (!coords) return;
-      try {
-        const snapshot = await fetchWeather(coords.lat, coords.lon);
-        setIcon(interpretWeatherCode(snapshot.current.weatherCode).icon);
-        setIsDay(snapshot.current.isDay);
-      } catch {
-        // the hero's default look is already the safe fallback - a failed
-        // fetch just means it stays there instead of matching live weather
-      }
-    }
-    init();
+    // The greeting and date follow her clock, not the server's - read it
+    // once on mount (server and first client render stay identical).
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setNow(new Date());
   }, []);
 
-  const mood = moodFromWeather(icon, isDay);
+  // Until the forecast arrives, guess day/night from her clock so the
+  // painting doesn't open on daylight at 23:00.
+  const guessIsDay = now ? now.getHours() >= 7 && now.getHours() < 19 : true;
+  const ready = weather.status === "ready";
+  const icon = ready ? interpretWeatherCode(weather.data.current.weatherCode).icon : null;
+  const isDay = ready ? weather.data.current.isDay : guessIsDay;
+  // No painting until we know at least the clock - then each better guess
+  // crossfades over the previous one.
+  const sky: HeroSky | null = now ? skyFrom(icon, isDay) : null;
+
+  const [layers, setLayers] = useState<HeroSky[]>([]);
+  if (sky && layers[layers.length - 1] !== sky) {
+    setLayers((l) => [...l.filter((s) => s !== sky), sky].slice(-2));
+  }
+
+  const night = sky === "night";
+
+  // Tell the floating nav whether it sits on the dark night painting (only
+  // matters on phones, where the painting runs under it).
+  useEffect(() => {
+    const root = document.documentElement;
+    root.dataset.hero = night ? "night" : "day";
+    return () => {
+      delete root.dataset.hero;
+    };
+  }, [night]);
 
   return (
-    <div className="relative overflow-hidden rounded-b-3xl pb-12 shadow-sm">
-      <HeroLandscape mood={mood} />
-      <div className="relative px-5 pt-8 pb-2">
-        <h1 className="font-display text-[1.7rem] leading-snug font-bold text-clay">
-          {greetingWord()}
-          {name ? "," : ""}
-          {name && <span className="block text-terracotta">{name}</span>}
-        </h1>
-        {!name && (
-          <SetupNotice>
-            όρισε το <code className="rounded bg-white/60 px-1 py-0.5">herName</code> στο{" "}
-            <code className="rounded bg-white/60 px-1 py-0.5">src/config/site.ts</code>.
-          </SetupNotice>
-        )}
+    <section
+      aria-label="Καλωσόρισμα"
+      className="relative -mt-[var(--nav-h)] h-[clamp(500px,68svh,600px)] lg:contents"
+    >
+      <figure className="absolute inset-0 overflow-hidden bg-plate lg:relative lg:inset-auto lg:min-h-[720px] lg:rounded-[3px] lg:[grid-area:img]">
+        {layers.map((s, i) => (
+          <Image
+            key={s}
+            src={HERO_PAINTING[s]}
+            alt={i === layers.length - 1 ? HERO_ALT[s] : ""}
+            fill
+            // Stored pre-optimised; see SECTION_PAINTING in tokens.ts.
+            unoptimized
+            loading="eager"
+            fetchPriority="high"
+            className={`object-cover object-[50%_100%] lg:object-[50%_60%] ${i === 0 ? "hero-paint" : "hero-fade"}`}
+          />
+        ))}
+        <WeatherEffect icon={icon} />
+        {/* The painting dissolves into the page on phones. */}
+        <div
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[120px] lg:hidden"
+          style={{ background: "linear-gradient(to bottom, rgb(250 246 236 / 0), var(--color-paper) 92%)" }}
+          aria-hidden="true"
+        />
+      </figure>
+
+      <div
+        className={`absolute inset-x-0 z-[1] px-[var(--gutter)] transition-colors duration-700 lg:static lg:px-0 lg:pt-6 lg:[grid-area:text] ${
+          night ? "text-paper lg:text-ink" : "text-ink"
+        }`}
+        style={{ top: "calc(var(--nav-h) + 2.25rem)" }}
+      >
+        <div className="hero-rise">
+          <p className={`sb-caps min-h-[1.3em] !text-current ${night ? "opacity-80" : "opacity-75"}`}>
+            {now ? dateLine(now) : " "}
+          </p>
+          {name ? (
+            <h1 className="mt-3.5 font-display">
+              <span className={`block text-[25px] leading-[1.1] font-normal lg:text-[32px] ${night ? "opacity-85" : "opacity-75"}`}>
+                {now ? `${greetingWord(now)},` : " "}
+              </span>
+              <span className="mt-1 block text-[54px] leading-[0.98] font-medium tracking-[-0.01em] lg:text-[80px]">
+                {name}
+              </span>
+            </h1>
+          ) : (
+            <SetupNotice>
+              όρισε το <code className="rounded bg-plate px-1 py-0.5">herName</code> στο{" "}
+              <code className="rounded bg-plate px-1 py-0.5">src/config/site.ts</code>.
+            </SetupNotice>
+          )}
+        </div>
       </div>
-    </div>
+    </section>
   );
 }

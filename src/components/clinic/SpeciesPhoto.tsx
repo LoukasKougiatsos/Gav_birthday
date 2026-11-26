@@ -28,7 +28,7 @@ export function SpeciesPhoto({ caseId, speciesEn }: { caseId: string; speciesEn:
     return (
       <figure className="overflow-hidden rounded-xl">
         <div className="relative h-40 w-full">
-          <Image src={`/species-photos/${caseId}.jpg`} alt={speciesEn} fill sizes="(max-width: 480px) 100vw, 448px" className="object-cover" />
+          <Image src={`/species-photos/${caseId}.jpg`} alt={speciesEn} fill sizes="(max-width: 480px) 100vw, 448px" unoptimized className="object-cover" />
         </div>
         <figcaption className="bg-ink/5 px-2 py-1 text-[10px] text-ink/50">{stored.attribution}</figcaption>
       </figure>

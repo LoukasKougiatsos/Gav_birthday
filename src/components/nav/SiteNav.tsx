@@ -1,15 +1,18 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { NAV_SECTIONS } from "@/lib/nav";
-import { NavIcon } from "@/components/icons/NavIcons";
-import { SECTION_ACCENT } from "@/components/ui/accents";
+import { BrandMark } from "@/components/icons/NavIcons";
+import { Caps, chapterNumeral } from "@/components/ui/Plate";
+import { SECTION_THUMB } from "@/design/tokens";
 
 export function SiteNav() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const [lastPathname, setLastPathname] = useState(pathname);
 
   // Close the drawer whenever the route changes (React's "adjust state
@@ -18,6 +21,16 @@ export function SiteNav() {
     setLastPathname(pathname);
     setOpen(false);
   }
+
+  // The bar is see-through at the very top of a page (on Home it floats
+  // over the painting) and becomes a strip of paper once content scrolls
+  // beneath it.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 6);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   // Lock the page behind the open drawer. `overflow: hidden` alone doesn't
   // stop iOS Safari from scrolling the body, so pin it with position: fixed
@@ -37,90 +50,133 @@ export function SiteNav() {
     };
   }, [open]);
 
+  // Escape closes the drawer.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  const isHome = pathname === "/";
   const current = NAV_SECTIONS.find((s) => (s.href === "/" ? pathname === "/" : pathname.startsWith(s.href)));
+  const chapters = NAV_SECTIONS.filter((s) => s.href !== "/");
 
   return (
     <>
-      {/* The guide's masthead: forest-green band, terracotta letterpress
-          rule beneath it, uppercase label on the left and the plate number
-          on the right. */}
+      {/* Its height is the --nav-h variable, which Home's hero painting uses
+          to tuck itself underneath. */}
       <header
-        className="sticky top-0 z-40 flex items-center justify-between border-b-[3px] border-terracotta bg-forest py-3 text-paper"
-        style={{
-          paddingTop: "calc(0.75rem + env(safe-area-inset-top))",
-          paddingLeft: "calc(1rem + env(safe-area-inset-left))",
-          paddingRight: "calc(1rem + env(safe-area-inset-right))",
-        }}
+        data-on-hero={isHome && !scrolled ? "" : undefined}
+        className={`site-nav sticky top-0 z-40 text-ink transition-[background-color,border-color] duration-300 ${
+          scrolled ? "border-b border-rule bg-paper/90 backdrop-blur-md" : "border-b border-transparent bg-paper/0"
+        }`}
+        style={{ height: "var(--nav-h)", paddingTop: "env(safe-area-inset-top)" }}
       >
-        <span className="flex items-center gap-2.5 font-[family-name:var(--font-label)] text-[13px] font-extrabold tracking-[0.18em] uppercase">
-          <NavIcon kind={current?.icon ?? "home"} className="h-5 w-5" />
-          {current?.label ?? "Αρχική"}
-        </span>
-        <button
-          type="button"
-          aria-label={open ? "Κλείσιμο μενού" : "Άνοιγμα μενού"}
-          aria-expanded={open}
-          onClick={() => setOpen((v) => !v)}
-          className="flex h-10 w-10 items-center justify-center rounded-sm text-paper transition-colors hover:bg-paper/15 active:bg-paper/25"
+        <div
+          className="mx-auto flex h-full max-w-[1280px] items-center justify-between gap-3"
+          style={{
+            paddingLeft: "calc(var(--gutter) + env(safe-area-inset-left))",
+            paddingRight: "calc(var(--gutter) - 4px + env(safe-area-inset-right))",
+          }}
         >
-          <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round">
-            {open ? (
-              <path d="M6 6l12 12M18 6 6 18" />
-            ) : (
-              <path d="M4 7h16M4 12h16M4 17h16" />
+          <Link href="/" className="flex min-h-11 min-w-0 items-center gap-2.5 !text-current" aria-label="Αρχική">
+            <BrandMark className="h-5 w-5 shrink-0" />
+            <span className="font-display text-[21px] leading-none italic">κοριτσάκι μου</span>
+            {!isHome && current && (
+              <>
+                <span className="mx-0.5 h-4 w-px shrink-0 bg-rule-strong" aria-hidden="true" />
+                <Caps className="truncate !text-[12px]">{current.label}</Caps>
+              </>
             )}
-          </svg>
-        </button>
+          </Link>
+          <button
+            type="button"
+            aria-label={open ? "Κλείσιμο μενού" : "Άνοιγμα μενού"}
+            aria-expanded={open}
+            onClick={() => setOpen((v) => !v)}
+            className="nav-menu-btn flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-rule-strong bg-paper/55 text-current backdrop-blur-sm transition-colors active:bg-plate"
+          >
+            <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth={1.25} strokeLinecap="round" aria-hidden="true">
+              <path d="M4.5 9.5h15M4.5 14.5h15" />
+            </svg>
+          </button>
+        </div>
       </header>
 
       {/* Backdrop */}
       <div
         onClick={() => setOpen(false)}
         aria-hidden="true"
-        className={`fixed inset-0 z-40 touch-none bg-ink/40 transition-opacity duration-200 ${
+        className={`fixed inset-0 z-40 touch-none bg-ink/25 transition-opacity duration-300 ${
           open ? "opacity-100" : "pointer-events-none opacity-0"
         }`}
       />
 
-      {/* Drawer - the guide's contents page */}
+      {/* Drawer: the book's contents page. */}
       <nav
-        aria-label="Ενότητες"
-        className={`fixed inset-y-0 right-0 z-50 flex w-72 max-w-[85vw] flex-col overflow-y-auto overscroll-contain border-l-[3px] border-forest bg-paper p-4 shadow-xl transition-transform duration-200 ${
-          open ? "translate-x-0" : "translate-x-full"
+        aria-label="Περιεχόμενα"
+        inert={!open}
+        className={`sb-paper fixed inset-y-0 right-0 z-50 flex w-[22rem] max-w-[90vw] flex-col overflow-y-auto overscroll-contain border-l border-rule transition-transform duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] motion-reduce:transition-none ${
+          open ? "translate-x-0" : "translate-x-[105%]"
         }`}
         style={{
-          paddingTop: "calc(1.5rem + env(safe-area-inset-top))",
-          paddingRight: "calc(1rem + env(safe-area-inset-right))",
-          paddingBottom: "calc(1rem + env(safe-area-inset-bottom))",
+          paddingTop: "calc(0.75rem + env(safe-area-inset-top))",
+          paddingRight: "calc(1.25rem + env(safe-area-inset-right))",
+          paddingBottom: "calc(1.5rem + env(safe-area-inset-bottom))",
+          paddingLeft: "1.5rem",
         }}
       >
-        <p className="plate-rule mb-3">Περιεχόμενα</p>
-        <div className="flex flex-col">
-          {NAV_SECTIONS.map((section, i) => {
+        <div className="flex items-center justify-between">
+          <p className="font-display text-[30px] leading-none italic">Περιεχόμενα</p>
+          <button
+            type="button"
+            aria-label="Κλείσιμο μενού"
+            onClick={() => setOpen(false)}
+            className="-mr-1 flex h-11 w-11 items-center justify-center rounded-full border border-rule-strong text-ink active:bg-plate"
+          >
+            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={1.3} strokeLinecap="round" aria-hidden="true">
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+
+        <ol className="mt-5 border-t border-rule">
+          {[NAV_SECTIONS.find((s) => s.href === "/")!, ...chapters].map((section) => {
             const isActive = section.href === "/" ? pathname === "/" : pathname.startsWith(section.href);
+            const n = chapters.indexOf(section);
+            const thumb = SECTION_THUMB[section.key];
             return (
-              <Link
-                key={section.key}
-                href={section.href}
-                className={`flex items-center gap-3 border-b border-ink/10 px-1 py-3 transition-colors ${
-                  isActive ? "bg-terracotta-tint text-clay" : "text-ink hover:bg-sand/50"
-                }`}
-              >
-                <span
-                  className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-sm ${SECTION_ACCENT[section.icon].badge}`}
+              <li key={section.key} className="border-b border-rule">
+                <Link
+                  href={section.href}
+                  aria-current={isActive ? "page" : undefined}
+                  className="group flex min-h-[68px] items-center gap-3 py-2.5 !text-ink"
                 >
-                  <NavIcon kind={section.icon} className="h-5 w-5" />
-                </span>
-                <span className="flex min-w-0 flex-col leading-tight">
-                  <span className="text-[17px] font-bold">{section.label}</span>
-                  <span className="plate-label">{section.labelEl}</span>
-                </span>
-                <span className="plate-label ml-auto shrink-0">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-              </Link>
+                  <span className="w-7 shrink-0 font-display text-[15px] italic text-ink/45">
+                    {n >= 0 ? chapterNumeral(n + 1) : ""}
+                  </span>
+                  <span
+                    className={`min-w-0 flex-1 font-display text-[22px] leading-tight ${
+                      isActive ? "text-terracotta" : "group-active:text-terracotta"
+                    }`}
+                  >
+                    {section.label}
+                    {isActive && <span className="sr-only"> (τρέχουσα σελίδα)</span>}
+                  </span>
+                  {thumb && (
+                    <span className="sb-plate relative h-[46px] w-[62px] shrink-0">
+                      <Image src={thumb} alt="" fill unoptimized className="object-cover" />
+                    </span>
+                  )}
+                </Link>
+              </li>
             );
           })}
+        </ol>
+
+        <div className="mt-auto flex justify-center pt-10">
+          <BrandMark className="h-5 w-5 opacity-80" strokeWidth={1.1} />
         </div>
       </nav>
     </>

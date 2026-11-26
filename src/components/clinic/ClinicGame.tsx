@@ -170,7 +170,7 @@ export function ClinicGame() {
       )}
 
       <ClinicScene>
-        <AnimalSprite caseId={daily.dailyCase.id} ageClass={daily.dailyCase.ageClass} state={spriteState} preload />
+        <AnimalSprite caseId={daily.dailyCase.id} ageClass={daily.dailyCase.ageClass} state={spriteState} preload unoptimized />
       </ClinicScene>
 
       <p className="text-sm text-ink/70">

@@ -23,5 +23,6 @@ export const config = {
   // api/push/daily-reminder is excluded too: Vercel Cron calls it with an
   // Authorization: Bearer $CRON_SECRET header, not a browser session, so it
   // can never carry km_auth - that route checks CRON_SECRET itself instead.
-  matcher: ["/((?!api/login|api/push/daily-reminder|login|_next/static|_next/image|favicon.ico).*)"],
+  // Same for api/mind/week-summary/generate (Sunday cron).
+  matcher: ["/((?!api/login|api/push/daily-reminder|api/mind/week-summary/generate|login|_next/static|_next/image|favicon.ico).*)"],
 };

@@ -3,6 +3,10 @@
     {
       "path": "/api/push/daily-reminder",
       "schedule": "0 17 * * *"
+    },
+    {
+      "path": "/api/mind/week-summary/generate",
+      "schedule": "0 6 * * 0"
     }
   ]
 }
