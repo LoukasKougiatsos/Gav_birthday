@@ -1,6 +1,6 @@
 {
   "disclaimer": "Curated for a specific vibe - modern, chef-driven, stylish-but-unstuffy spots in the spirit of Myoko (Glyfada) and Akra (Pangrati): creative/fusion cooking, small plates, natural wine, specialty bakeries. Not traditional tavernas, not white-tablecloth tasting menus. Each entry was found in a named 2025-2026 food-press source (see 'source'); coordinates are from OpenStreetMap - exact where the venue itself is mapped, street-level otherwise. Refreshed weekly by a scheduled agent (see DEPLOY.md). ALREADY BEEN - never add these back: Akra (Pangrati).",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "places": [
     {
       "id": "myoko-glyfada",
@@ -456,6 +456,32 @@
       "neighborhood": "Νέος Κόσμος",
       "source": "Onassis.org 'Amphibian - Transitional Gastronomy'; Athinorama.gr νέα-ανοίγματα 2026, Λεωφ. Συγγρού 107-109, Νέος Κόσμος.",
       "addedAt": "2026-11-23"
+    },
+    {
+      "id": "cerdo-negro-petralona",
+      "name": "Cerdo Negro 1985",
+      "nameEl": "Cerdo Negro 1985",
+      "category": "restaurant",
+      "lat": 37.97654,
+      "lon": 23.71312,
+      "radius": "short_drive",
+      "description": "Δυο αδέρφια ενώνουν τις ελληνικές ρίζες τους με το πάθος τους για την ισπανική κουζίνα, σε μια αυλή στα Πετράλωνα όπου σχεδόν όλα περνάνε από τη φωτιά - Bib Gourmand του Michelin. Να ξεκινήσεις με το σπιτικό ψωμί και το 'Welcome to Cerdo Negro'.",
+      "neighborhood": "Πετράλωνα",
+      "source": "MICHELIN Guide Athens-Thessaloniki-Santorini 2027 (Bib Gourmand), Βίτωνος 5, Κάτω Πετράλωνα.",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "ovio-plaka",
+      "name": "Ovio",
+      "nameEl": "Ovio",
+      "category": "restaurant",
+      "lat": 37.97478,
+      "lon": 23.73289,
+      "radius": "short_drive",
+      "description": "Σύγχρονη ιταλική κουζίνα στην Απόλλωνος, στην άκρη της Πλάκας - risotto, gnocchi με gorgonzola και αχλάδι, νεαπολιτάνικη πίτσα canotto, σε χαλαρό χώρο με ανοιχτή κουζίνα και τιμές πιο προσιτές απ' όσο δείχνει η ποιότητα.",
+      "neighborhood": "Πλάκα",
+      "source": "MICHELIN Guide Athens-Thessaloniki-Santorini 2027 (Main Selection); Απόλλωνος 4, Πλάκα.",
+      "addedAt": "2026-11-30"
     }
   ]
 }
