@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "source": "athinorama.gr/theatre/guide and /theatre/guide/premieres - refreshed weekly by a scheduled agent, see DEPLOY.md",
   "shows": [
     {
@@ -60,9 +60,9 @@
       "venue": "Εθνικό Θέατρο",
       "scheduleText": "Πέμ.-Σάβ. 8 μ.μ., Κυρ., Τετ. 6 μ.μ.",
       "priceText": "€ 25-5",
-      "until": "Πρεμιέρα 28/11",
-      "status": "premiere",
-      "note": "Τσέχωφ στο Εθνικό - μεγάλη παραγωγή, κλείσε θέση νωρίς για την πρεμιέρα.",
+      "until": "Έως 20/12",
+      "status": "running",
+      "note": "Τσέχωφ στο Εθνικό - μεγάλη παραγωγή, πλέον σε εξέλιξη έως τις 20/12.",
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/3e/3ea35987240b4fcd8abf82df4b8b2351.jpg?quality=81&404=default&v=4"
     },
     {
@@ -186,10 +186,10 @@
       "venue": "Δημοτικό Θέατρο Πειραιά",
       "scheduleText": "Τετ., Κυρ. 7 μ.μ., Πέμ.-Παρ. 8.30 μ.μ., Σάβ. 5.30 μ.μ./9 μ.μ.",
       "priceText": "€ 35-15",
-      "until": "Πρεμιέρα 25/11",
-      "status": "premiere",
-      "note": "Ο Άρης Μπινιάρης μεταφέρει στη σκηνή την εμβληματική ταινία του Λαρς φον Τρίερ - πρεμιέρα 25/11, από τις πιο αναμενόμενες παραγωγές της σεζόν στο Δημοτικό Θέατρο Πειραιά.",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/f1/f1f27f7768db67d0927656258f5799dd_DOGVILLE_Palivos©_high-50.jpg?quality=81&404=default&v=4"
+      "until": "Έως 23/12",
+      "status": "running",
+      "note": "Ο Άρης Μπινιάρης μεταφέρει στη σκηνή την εμβληματική ταινία του Λαρς φον Τρίερ - πλέον σε εξέλιξη στο Δημοτικό Θέατρο Πειραιά έως τις 23/12.",
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/8a/8a9c964ace6b6b5a826b3ac0a40196bd_unnamed - 2026-11-27T141509.958.jpg?quality=81&404=default&v=4"
     },
     {
       "id": "people-places-and-things-2026",
@@ -203,6 +203,18 @@
       "note": "Βραβευμένο σύγχρονο βρετανικό έργο για την εξάρτηση και την επιστροφή στη ζωή - μόλις ανέβηκε στην Κνωσό, ξεχωρίζει για το δυνατό θέμα του.",
       "ticketUrl": "https://www.more.com/theater/people-places-things-1",
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/11/1138851ffb90a446d9380453e940b769_People Places _ Things _Χρήστος Συμεωνίδης (2).jpg?quality=81&404=default&v=4"
+    },
+    {
+      "id": "poly-kako-gia-to-tipota-2026",
+      "addedAt": "2026-11-30",
+      "title": "Πολύ κακό για το τίποτα",
+      "venue": "Εθνικό Θέατρο Rex",
+      "scheduleText": "Τετ., Κυρ. 7 μ.μ., Πέμ.-Σάβ. 8.30 μ.μ.",
+      "priceText": "€ 20-10",
+      "until": "Πρεμιέρα 16/12",
+      "status": "premiere",
+      "note": "Σαιξπηρική κωμωδία με ζωντανή μουσική σε διασκευή Κ. Ρήγου, στο Εθνικό Θέατρο Rex - κλείσε θέση πριν εξαντληθούν τα εισιτήρια της πρεμιέρας.",
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/5c/5c2f140b8201468eed16de7bad40e12c_ΠΟΛΥ ΚΑΚΟ ΓΙΑ ΤΟ ΤΙΠΟΤΑ (6).jpg?quality=81&404=default&v=4"
     }
   ]
 }
