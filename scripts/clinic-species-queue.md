@@ -112,9 +112,9 @@ rules) so the list never runs dry.
 
 ## Week of 2026-12-09
 
-- [ ] normal | reptile | Balkan Agama | juvenile
+- [!] normal | reptile | Balkan Agama | juvenile — not a recognized species; no lizard is standardly called "Balkan Agama" in English or Greek sources (closest real species, Stellagama stellio, is called the starred agama/hardun)
 - [ ] normal | reptile | Erhard's Wall Lizard | juvenile
-- [ ] normal | marine | Common Minke Whale | juvenile (calf)
+- [!] normal | marine | Common Minke Whale | juvenile (calf) — not a realistic Greek rescue-centre patient; no resident Mediterranean population, with only one or two historical stranding records in Greece ever (same issue as the Long-finned Pilot Whale entry above)
 - [ ] normal | bird | European Goldfinch | fledgling
 - [ ] normal | mammal | European Wildcat | juvenile
 - [ ] rare | mammal | Eurasian Otter | juvenile
