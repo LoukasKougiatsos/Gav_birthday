@@ -26,8 +26,8 @@ const shared = {
 function HomeGlyph({ className }: IconProps) {
   return (
     <svg {...shared} className={className} aria-hidden="true">
-      <path d="M3 11.5 12 4l9 7.5" />
-      <path d="M5.5 10v9a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1v-9" />
+      <path d="M4 10.4 12 4l8 6.4V19a1.5 1.5 0 0 1-1.5 1.5H5.5A1.5 1.5 0 0 1 4 19v-8.6Z" />
+      <path d="M9.5 20.5v-5.2a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v5.2" />
     </svg>
   );
 }
@@ -35,11 +35,11 @@ function HomeGlyph({ className }: IconProps) {
 function ClinicGlyph({ className }: IconProps) {
   return (
     <svg {...shared} className={className} aria-hidden="true">
-      <circle cx="8.2" cy="8" r="1.6" />
-      <circle cx="12" cy="6.3" r="1.6" />
-      <circle cx="15.8" cy="8" r="1.6" />
-      <path d="M9 13.5c0-1.8 1.4-3 3-3s3 1.2 3 3-1.4 3.5-3 3.5-3-1.7-3-3.5Z" />
-      <path d="M12 20v-3" />
+      <ellipse cx="6.2" cy="10.6" rx="1.7" ry="2.1" />
+      <ellipse cx="9.6" cy="6.6" rx="1.7" ry="2.2" />
+      <ellipse cx="14.4" cy="6.6" rx="1.7" ry="2.2" />
+      <ellipse cx="17.8" cy="10.6" rx="1.7" ry="2.1" />
+      <path d="M12 11.6c-2.6 0-5 3.2-5 5.6 0 1.6 1.2 2.6 2.7 2.6.9 0 1.5-.4 2.3-.4s1.4.4 2.3.4c1.5 0 2.7-1 2.7-2.6 0-2.4-2.4-5.6-5-5.6Z" />
     </svg>
   );
 }
@@ -47,11 +47,9 @@ function ClinicGlyph({ className }: IconProps) {
 function ExerciseGlyph({ className }: IconProps) {
   return (
     <svg {...shared} className={className} aria-hidden="true">
-      <path d="M7 8v8" />
-      <path d="M17 8v8" />
-      <path d="M4.5 10.5v3" />
-      <path d="M19.5 10.5v3" />
-      <path d="M7 12h10" />
+      <rect x="5" y="7" width="3" height="10" rx="1.2" />
+      <rect x="16" y="7" width="3" height="10" rx="1.2" />
+      <path d="M2.8 10v4M21.2 10v4M8 12h8" />
     </svg>
   );
 }
@@ -59,10 +57,9 @@ function ExerciseGlyph({ className }: IconProps) {
 function AnimalsGlyph({ className }: IconProps) {
   return (
     <svg {...shared} className={className} aria-hidden="true">
-      <circle cx="8" cy="10" r="3.2" />
-      <circle cx="16" cy="10" r="3.2" />
-      <path d="M8 6.5V5M16 6.5V5" />
-      <path d="M4.8 13.5c1 2.4 2.8 5 3.2 5.5M19.2 13.5c-1 2.4-2.8 5-3.2 5.5" />
+      <path d="M5 4.5 8.4 8a8.6 8.6 0 0 1 7.2 0L19 4.5v8.2c0 4-3.1 6.8-7 6.8s-7-2.8-7-6.8V4.5Z" />
+      <path d="M9.4 12.4h.01M14.6 12.4h.01" strokeWidth={2.6} />
+      <path d="M11 15.2h2l-1 1-1-1Z" />
     </svg>
   );
 }
@@ -70,9 +67,9 @@ function AnimalsGlyph({ className }: IconProps) {
 function PlantsGlyph({ className }: IconProps) {
   return (
     <svg {...shared} className={className} aria-hidden="true">
-      <path d="M12 20V10" />
-      <path d="M12 12C12 7 8 5 4 5c0 5 3 8 8 7Z" />
-      <path d="M12 10c0-4 3-6 8-6 0 4.5-2.5 7-8 7" />
+      <path d="M12 20.5V11" />
+      <path d="M12 13.5C12 9 9.2 6.5 4.5 6.5c0 4.6 2.8 7 7.5 7Z" />
+      <path d="M12 11c0-4 2.6-6.5 7.5-6.5 0 4.4-2.6 6.5-7.5 6.5Z" />
     </svg>
   );
 }
@@ -80,9 +77,9 @@ function PlantsGlyph({ className }: IconProps) {
 function KitchenGlyph({ className }: IconProps) {
   return (
     <svg {...shared} className={className} aria-hidden="true">
-      <path d="M5 11h14v2a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6v-2Z" />
-      <path d="M4 11h16" />
-      <path d="M8 8.5C8 6.5 9 5 9 5M12 8.5C12 6 13 4.5 13 4.5M16 8.5c0-2 1-3.5 1-3.5" />
+      <path d="M4.5 11.5h15v2.5a6 6 0 0 1-6 6h-3a6 6 0 0 1-6-6v-2.5Z" />
+      <path d="M2.5 11.5h19" />
+      <path d="M9 8.2c-.6-.8-.6-1.7 0-2.5s.6-1.7 0-2.5M13 8.2c-.6-.8-.6-1.7 0-2.5s.6-1.7 0-2.5M17 8.2c-.6-.8-.6-1.7 0-2.5" />
     </svg>
   );
 }
@@ -90,8 +87,8 @@ function KitchenGlyph({ className }: IconProps) {
 function DiscoverGlyph({ className }: IconProps) {
   return (
     <svg {...shared} className={className} aria-hidden="true">
-      <circle cx="12" cy="12" r="8.5" />
-      <path d="M15 9l-2 5-5 2 2-5 5-2Z" />
+      <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" />
+      <circle cx="12" cy="10" r="2.4" />
     </svg>
   );
 }
@@ -99,9 +96,8 @@ function DiscoverGlyph({ className }: IconProps) {
 function MindGlyph({ className }: IconProps) {
   return (
     <svg {...shared} className={className} aria-hidden="true">
-      <path d="M6.5 14.5a4 4 0 0 1 0-8 4.5 4.5 0 0 1 8.7-1.4A3.8 3.8 0 0 1 17.5 13a3.5 3.5 0 0 1-.4 1.5" />
-      <path d="M6.5 14.5h11" />
-      <path d="M9 18h6" />
+      <path d="M19.5 14.6A8 8 0 1 1 9.4 4.5a6.4 6.4 0 0 0 10.1 10.1Z" />
+      <path d="M16.5 3.5v3M15 5h3" />
     </svg>
   );
 }
@@ -109,8 +105,7 @@ function MindGlyph({ className }: IconProps) {
 function UsGlyph({ className }: IconProps) {
   return (
     <svg {...shared} className={className} aria-hidden="true">
-      <path d="M9.2 19c-3.2-2.2-6-4.8-6-8a4 4 0 0 1 7-2.6A4 4 0 0 1 17 10c0 3.2-2.8 5.8-6 8l-.9.6-.9-.6Z" />
-      <path d="M13 6a3.6 3.6 0 0 1 5-3 3.6 3.6 0 0 1 1 5.6" />
+      <path d="M12 20c-1-.6-8.5-5-8.5-10.6A4.6 4.6 0 0 1 12 6.8a4.6 4.6 0 0 1 8.5 2.6C20.5 15 13 19.4 12 20Z" />
     </svg>
   );
 }
@@ -118,10 +113,9 @@ function UsGlyph({ className }: IconProps) {
 function TheatreGlyph({ className }: IconProps) {
   return (
     <svg {...shared} className={className} aria-hidden="true">
-      <path d="M12 3.5c-3.4 0-6 2.5-6 5.7 0 2.3 1.2 4 2.4 5.9 1 1.6 1.9 3.4 3.6 3.4s2.6-1.8 3.6-3.4c1.2-1.9 2.4-3.6 2.4-5.9 0-3.2-2.6-5.7-6-5.7Z" />
-      <circle cx="9.3" cy="9.5" r="1" />
-      <circle cx="14.7" cy="9.5" r="1" />
-      <path d="M9 14c1.2 1.3 4.8 1.3 6 0" />
+      <path d="M4.5 4.5c5 1.6 10 1.6 15 0v6.5c0 5-3.4 9-7.5 9s-7.5-4-7.5-9V4.5Z" />
+      <path d="M8.4 10.2c.7-.6 1.6-.6 2.3 0M13.3 10.2c.7-.6 1.6-.6 2.3 0" />
+      <path d="M9 14.2c1.6 1.7 4.4 1.7 6 0" />
     </svg>
   );
 }
@@ -142,4 +136,24 @@ const GLYPHS: Record<IconKind, (props: IconProps) => React.ReactElement> = {
 export function NavIcon({ kind, className }: { kind: IconKind; className?: string }) {
   const Glyph = GLYPHS[kind];
   return <Glyph className={className} />;
+}
+
+/** The site's mark: a single pen-drawn heart in rust - drawn with the same
+ * fine line as the hairline rules, so it reads as a printer's ornament
+ * rather than an app logo. */
+export function BrandMark({ className, strokeWidth = 1.3 }: { className?: string; strokeWidth?: number }) {
+  return (
+    <svg
+      viewBox={ICON_VIEWBOX}
+      className={className}
+      fill="none"
+      stroke="var(--color-terracotta)"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M12 20.5c-4.6-3-8-6.1-8-10a4.2 4.2 0 0 1 8-1.9 4.2 4.2 0 0 1 8 1.9c0 3.9-3.4 7-8 10Z" />
+    </svg>
+  );
 }

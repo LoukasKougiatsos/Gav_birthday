@@ -16,7 +16,6 @@ export const NAV_SECTIONS: NavSection[] = [
   { key: "clinic", href: "/clinic", label: "Το Ιατρείο", labelEl: "The Clinic", icon: "clinic" },
   { key: "exercise", href: "/exercise", label: "Γυμναστική", labelEl: "Exercise", icon: "exercise" },
   { key: "plants", href: "/plants", label: "Κήπος", labelEl: "Garden", icon: "plants" },
-  { key: "kitchen", href: "/kitchen", label: "Κουζίνα", labelEl: "Kitchen", icon: "kitchen" },
   { key: "discover", href: "/discover", label: "Ανακάλυψε", labelEl: "Discover", icon: "discover" },
   { key: "theatre", href: "/theatre", label: "Θέατρο", labelEl: "Theatre", icon: "theatre" },
   { key: "mind", href: "/mind", label: "Ψυχή", labelEl: "Mind", icon: "mind" },

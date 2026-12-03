@@ -6,6 +6,8 @@ import {
   MOOD_OPTIONS,
   MOOD_LABEL_EL,
   MOOD_TAGS,
+  addCustomTag,
+  loadCustomTags,
   todaysMood,
   saveMoodEntry,
   type MoodOption,
@@ -25,9 +27,12 @@ export function MoodCheckIn({ onMoodChange }: { onMoodChange?: (mood: MoodOption
   const [mood, setMood] = useState<MoodOption | null>(null);
   const [tags, setTags] = useState<string[]>([]);
   const [savedOnce, setSavedOnce] = useState(false);
+  const [customTags, setCustomTags] = useState<string[]>([]);
+  const [newTag, setNewTag] = useState("");
 
   useEffect(() => {
     async function init() {
+      setCustomTags(loadCustomTags());
       const existing = todaysMood();
       if (existing) {
         setMood(existing.mood);
@@ -52,6 +57,14 @@ export function MoodCheckIn({ onMoodChange }: { onMoodChange?: (mood: MoodOption
     const next = tags.includes(tag) ? tags.filter((t) => t !== tag) : [...tags, tag];
     setTags(next);
     if (mood) saveMoodEntry(mood, next, dailySeed());
+  }
+
+  function handleAddTag() {
+    const clean = newTag.trim().toLowerCase();
+    if (!clean) return;
+    setCustomTags(addCustomTag(clean));
+    setNewTag("");
+    if (!tags.includes(clean)) toggleTag(clean);
   }
 
   return (
@@ -86,7 +99,7 @@ export function MoodCheckIn({ onMoodChange }: { onMoodChange?: (mood: MoodOption
         <div className="flex flex-col gap-1.5">
           <p className="text-xs text-ink/50">Θέλεις να προσθέσεις κάτι; (προαιρετικό)</p>
           <div className="flex flex-wrap gap-1.5">
-            {MOOD_TAGS.map((tag) => (
+            {[...MOOD_TAGS, ...customTags].map((tag) => (
               <button
                 key={tag}
                 type="button"
@@ -99,6 +112,28 @@ export function MoodCheckIn({ onMoodChange }: { onMoodChange?: (mood: MoodOption
               </button>
             ))}
           </div>
+          <form
+            className="flex gap-2 pt-1"
+            onSubmit={(e) => {
+              e.preventDefault();
+              handleAddTag();
+            }}
+          >
+            <input
+              value={newTag}
+              onChange={(e) => setNewTag(e.target.value)}
+              maxLength={24}
+              placeholder="Δική σου λέξη..."
+              className="min-w-0 flex-1 rounded-full border border-sand bg-white/70 px-3 py-1 text-xs text-ink focus:border-lavender/60 focus:outline-none"
+            />
+            <button
+              type="submit"
+              disabled={!newTag.trim()}
+              className="rounded-full bg-white/70 px-3 py-1 text-xs text-ink/60 disabled:opacity-40"
+            >
+              Προσθήκη
+            </button>
+          </form>
         </div>
       )}
 

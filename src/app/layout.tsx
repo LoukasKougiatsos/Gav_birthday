@@ -1,30 +1,27 @@
 import type { Metadata, Viewport } from "next";
-import { Alegreya, Alegreya_Sans, Roboto_Mono } from "next/font/google";
+import { Alegreya, Alegreya_Sans } from "next/font/google";
 import { SiteNav } from "@/components/nav/SiteNav";
 import { SyncGate } from "@/components/sync/SyncGate";
 import "./globals.css";
 
-// Three faces, each with one job - this is what carries the field-guide
-// register. Alegreya sets headings and body copy, Alegreya Sans the
-// uppercase letterspaced section labels, Roboto Mono the plate numbers and
-// figure captions. All three ship a Greek subset, which the whole UI needs.
+// Two faces from one family - the storybook register. Alegreya (book serif,
+// with a real italic for asides and quotes) sets headings and numerals;
+// Alegreya Sans sets body copy and the small tracked labels. Both need the
+// Greek subset: the whole UI is Greek-first.
 const alegreya = Alegreya({
   variable: "--font-alegreya",
   subsets: ["latin", "greek"],
-  weight: ["400", "500", "700", "800"],
+  weight: ["400", "500", "600"],
   style: ["normal", "italic"],
+  display: "swap",
 });
 
 const alegreyaSans = Alegreya_Sans({
   variable: "--font-alegreya-sans",
   subsets: ["latin", "greek"],
-  weight: ["400", "700", "800"],
-});
-
-const robotoMono = Roboto_Mono({
-  variable: "--font-roboto-mono",
-  subsets: ["latin", "greek"],
-  weight: ["400", "500"],
+  weight: ["400", "500", "700"],
+  style: ["normal", "italic"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -36,9 +33,8 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  // Matches the forest-green nav bar rather than the page, so the iOS
-  // status bar reads as part of the header.
-  themeColor: "#3a4a31",
+  // The paper colour, so the iOS status bar reads as part of the page.
+  themeColor: "#faf6ec",
   // Lets iOS extend the page under the notch/Dynamic Island and home
   // indicator so the env(safe-area-inset-*) values below actually apply,
   // instead of Safari just leaving that strip solid black.
@@ -51,13 +47,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${alegreya.variable} ${alegreyaSans.variable} ${robotoMono.variable} h-full antialiased`}
-    >
-      {/* Background comes from globals.css (parchment + ruled grain) -
-          don't re-add bg-paper here or it hides the grain. */}
-      <body className="min-h-full flex flex-col text-ink">
+    <html lang="el" className={`${alegreya.variable} ${alegreyaSans.variable} h-full antialiased`}>
+      {/* Background (paper + stippled grain) comes from globals.css - don't
+          add bg-paper here or it hides the grain. */}
+      <body className="flex min-h-full flex-col text-ink">
         <SiteNav />
         <main className="flex-1" style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>
           <SyncGate>{children}</SyncGate>
