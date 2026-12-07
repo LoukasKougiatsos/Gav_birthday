@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "source": "athinorama.gr/theatre/guide and /theatre/guide/premieres - refreshed weekly by a scheduled agent, see DEPLOY.md",
   "shows": [
     {
@@ -12,7 +12,7 @@
       "until": "Σε εξέλιξη",
       "status": "running",
       "note": "Ο πιο σκοτεινός Σαίξπηρ σε νέα, πολυμελή παραγωγή σε σκηνοθεσία Κ. Ευαγγελάτου.",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/60/60c467c644d7416cba38f59bd937df2e.jpg?quality=81&404=default&v=4"
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/89/8942cfcce6d5284b18f89981cf5f3d00_ΜΑΚΜΠΕΘ 1 (1).jpg?quality=81&404=default&v=4"
     },
     {
       "id": "oi-12-enorkoi-2026",
@@ -51,7 +51,7 @@
       "status": "running",
       "note": "Ο πιο ρομαντικός ήρωας του θεάτρου σε μεγάλη σκηνή, πλέον σε εξέλιξη.",
       "ticketUrl": "https://www.more.com/theater/cyrano",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/48/48d7ae9a319e4b21bbf85f7b6aa4b13d.jpg?quality=81&404=default&v=4"
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/50/502ccf16560cf2da5fa0d1a79cf2df94_Surano-akropol.9jpg.jpg?quality=81&404=default&v=4"
     },
     {
       "id": "o-vyssinokipos-2026",
@@ -66,19 +66,6 @@
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/3e/3ea35987240b4fcd8abf82df4b8b2351.jpg?quality=81&404=default&v=4"
     },
     {
-      "id": "anthropoi-kai-pontikoi-2026",
-      "addedAt": "2026-09-18",
-      "title": "Άνθρωποι και ποντίκια",
-      "venue": "Cartel Τεχνοχώρος",
-      "scheduleText": "Πέμ.-Κυρ. 9 μ.μ.",
-      "priceText": "€ 25, 18, 15",
-      "until": "Έως 6/12",
-      "status": "running",
-      "note": "Στάινμπεκ σε μικρό, έντονο σκηνικό χώρο - σε εξέλιξη έως τις 6/12.",
-      "ticketUrl": "https://www.more.com/theater/anthropoi-kai-pontikia-tou-tzon-stainmpek",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/d2/d2083b24db9d4d5f91d38dc47ad0c8bc.jpg?quality=81&404=default&v=4"
-    },
-    {
       "id": "kokkino-2026",
       "addedAt": "2026-10-06",
       "title": "Κόκκινο",
@@ -89,44 +76,6 @@
       "status": "running",
       "note": "Το έργο του John Logan για τον ζωγράφο Ρόθκο, σε σκηνοθεσία Κιμούλη - σε μεγάλη διάρκεια έως τον Μάιο.",
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/94/94b3be1158d94560802a1121a45da1af.jpg?quality=81&404=default&v=4"
-    },
-    {
-      "id": "mcneal-2026",
-      "addedAt": "2026-10-06",
-      "title": "McNeal",
-      "venue": "Νέος Ακάδημος",
-      "scheduleText": "Πέμ., Παρ. 9 μ.μ., Σάβ. 6 μ.μ./9 μ.μ., Κυρ. 6 μ.μ., Τετ. 8 μ.μ.",
-      "priceText": "Από € 15",
-      "until": "Σε εξέλιξη",
-      "status": "running",
-      "note": "Αμερικανικό έργο για έναν συγγραφέα και την τεχνητή νοημοσύνη - σε εξέλιξη στον Νέο Ακάδημο.",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/83/836e41b1fa374121a0a35f819d60f963.jpg?quality=81&404=default&v=4"
-    },
-    {
-      "id": "mompi-ntik-2026",
-      "addedAt": "2026-10-26",
-      "title": "Μόμπι Ντικ",
-      "venue": "Νέος Ακάδημος",
-      "scheduleText": "Δευτ., Τρ. 9.15 μ.μ.",
-      "priceText": "€ 20-18",
-      "until": "Έως 5/1",
-      "status": "running",
-      "note": "Το κλασικό μυθιστόρημα του Μέλβιλ στη σκηνή του Νέου Ακάδημου - δυνατή παράσταση, σε εξέλιξη έως τον Ιανουάριο.",
-      "ticketUrl": "https://www.more.com/theater/mompintik",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/fe/fe3868635998d20b92557ac38000a577_3757©Patroklos_Skafidas.jpg?quality=81&404=default&v=4"
-    },
-    {
-      "id": "i-panagia-ton-parision-2026",
-      "addedAt": "2026-10-26",
-      "title": "Η Παναγία των Παρισίων",
-      "venue": "Θέατρον του Κέντρου Πολιτισμού Ελληνικός Κόσμος",
-      "scheduleText": "Σάβ. 2.30 μ.μ., Κυρ. 11.30 π.μ.",
-      "priceText": "€ 25-12",
-      "until": "Έως 13/12",
-      "status": "running",
-      "note": "Μεγάλη, οικογενειακή διασκευή του κλασικού του Ουγκό σε εντυπωσιακή σκηνή - Σάββατα και Κυριακές, μέχρι τα μέσα Δεκεμβρίου.",
-      "ticketUrl": "https://www.more.com/theater/children/i-panagia-ton-parision",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/e4/e4491aa1087b429bbb44fd006db3988f.jpg?quality=81&404=default&v=4"
     },
     {
       "id": "aias-i-trela-2026",
@@ -215,6 +164,30 @@
       "status": "premiere",
       "note": "Σαιξπηρική κωμωδία με ζωντανή μουσική σε διασκευή Κ. Ρήγου, στο Εθνικό Θέατρο Rex - κλείσε θέση πριν εξαντληθούν τα εισιτήρια της πρεμιέρας.",
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/5c/5c2f140b8201468eed16de7bad40e12c_ΠΟΛΥ ΚΑΚΟ ΓΙΑ ΤΟ ΤΙΠΟΤΑ (6).jpg?quality=81&404=default&v=4"
+    },
+    {
+      "id": "drakoulas-2026",
+      "addedAt": "2026-12-07",
+      "title": "Δράκουλας",
+      "venue": "Εθνικό Θέατρο",
+      "scheduleText": "Τετ., Κυρ. 7 μ.μ., Πέμ.-Σάβ. 8.30 μ.μ.",
+      "priceText": "€ 22-12",
+      "until": "Πρεμιέρα 16/12",
+      "status": "premiere",
+      "note": "Ο Μπραμ Στόκερ στο Εθνικό Θέατρο, σε μετάφραση Παπαδιαμάντη και σκηνοθεσία Κ. Ντέλλα - κλείσε θέση έγκαιρα, μεγάλο όνομα σε μεγάλη σκηνή.",
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/c3/c3268fd78cdff99bc9082b1bc03377f8_NATIONAL-THEATRE-DRACULA-PRE-PROMO-by-Mike-Rafail-3.jpg?quality=81&404=default&v=4"
+    },
+    {
+      "id": "stathmos-o-2026",
+      "addedAt": "2026-12-07",
+      "title": "Σταθμός Ω",
+      "venue": "Εθνικό Θέατρο",
+      "scheduleText": "Τετ., Κυρ. 8.30 μ.μ., Πέμ.-Σάβ. 6.30 μ.μ.",
+      "priceText": "€ 12-5",
+      "until": "Πρεμιέρα 18/12",
+      "status": "premiere",
+      "note": "Σύγχρονο ελληνικό έργο εμπνευσμένο από την Ιλιάδα, επιστρέφει στο Εθνικό Θέατρο για δεύτερη χρονιά - κλείσε εισιτήριο πριν εξαντληθούν οι πρώτες παραστάσεις.",
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/56/56a8aaa7627c43975c21dddc3b842904__DSC0158.jpg?quality=81&404=default&v=4"
     }
   ]
 }
