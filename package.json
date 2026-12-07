@@ -12,14 +12,11 @@
     "check:portraits": "node scripts/check-clinic-portraits.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.14.0",
-    "@vercel/blob": "^2.9.0",
     "leaflet": "^1.9.4",
     "next": "16.2.10",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "react-leaflet": "^5.0.0",
-    "sharp": "^0.35.5",
     "web-push": "^3.6.7"
   },
   "devDependencies": {

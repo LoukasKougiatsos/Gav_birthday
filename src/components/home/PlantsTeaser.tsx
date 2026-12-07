@@ -1,26 +1,26 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { loadGarden, computeWateringPlan, STATUS_LABEL_EL } from "@/lib/plants";
-import { TeaserTile, TilePainting } from "@/components/home/TeaserTile";
-import { balconyImage, loadBalcony } from "@/lib/balcony";
+import { Card } from "@/components/ui/Card";
+import { NavIcon } from "@/components/icons/NavIcons";
+import { SECTION_ACCENT } from "@/components/ui/accents";
 
 interface TeaserState {
   plantName: string | null;
   status: "fine" | "soon" | "thirsty" | null;
-  /** Her current balcony painting (empty until she adds a plant). */
-  painting: string;
 }
 
-export function PlantsTeaser({ n, section }: { n: number; section: string }) {
+export function PlantsTeaser() {
   const [state, setState] = useState<TeaserState | null>(null);
+  const accent = SECTION_ACCENT.plants;
 
   useEffect(() => {
     // One-time sync from localStorage on mount, see ClinicGame.tsx for the
     // fuller rationale. No weather fetch here - that's an enhancement the
     // Plants page itself applies; this teaser uses each plant's base interval.
     const garden = loadGarden();
-    const anyThirsty = garden.some((p) => computeWateringPlan(p, null).status === "thirsty");
     const mostUrgent = [...garden].sort(
       (a, b) => computeWateringPlan(a, null).daysUntilNext - computeWateringPlan(b, null).daysUntilNext
     )[0];
@@ -28,22 +28,32 @@ export function PlantsTeaser({ n, section }: { n: number; section: string }) {
     setState({
       plantName: mostUrgent?.name ?? null,
       status: mostUrgent ? computeWateringPlan(mostUrgent, null).status : null,
-      painting: balconyImage(loadBalcony(), anyThirsty),
     });
   }, []);
 
+  if (!state) {
+    return (
+      <Card tone={accent.tone} className="h-[74px] animate-pulse">
+        <span className="sr-only">Φόρτωση…</span>
+      </Card>
+    );
+  }
+
   return (
-    <TeaserTile
-      href="/plants"
-      n={n}
-      section={section}
-      // Her live balcony painting - repainted on the Garden page whenever she
-      // adds or removes a plant (see src/lib/balcony.ts).
-      picture={state ? <TilePainting src={state.painting} position="50% 55%" /> : null}
-      value={state ? (state.plantName ?? "Πρόσθεσε το πρώτο σου φυτό") : undefined}
-      meta={state?.status ? STATUS_LABEL_EL[state.status] : undefined}
-      metaAccent={state?.status === "thirsty"}
-      waiting={state?.status === "thirsty"}
-    />
+    <Link href="/plants">
+      <Card tone={accent.tone} className="flex items-center gap-3">
+        <div className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full ${accent.badge}`}>
+          <NavIcon kind="plants" className="h-5 w-5" />
+        </div>
+        <div className="flex flex-1 flex-col items-start gap-1">
+          <p className="text-sm text-ink/80">
+            {state.plantName ? `${state.plantName}` : "Πρόσθεσε το πρώτο σου φυτό"}
+          </p>
+          {state.status && (
+            <p className="rounded-full bg-white/60 px-2 py-0.5 text-xs text-forest">{STATUS_LABEL_EL[state.status]}</p>
+          )}
+        </div>
+      </Card>
+    </Link>
   );
 }

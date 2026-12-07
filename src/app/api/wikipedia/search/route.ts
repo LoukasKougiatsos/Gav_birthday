@@ -24,11 +24,7 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ results: [] });
   }
 
-  // A Greek name ("Βασιλικός") finds writers and villages on English
-  // Wikipedia, so Greek queries search Greek Wikipedia instead. Its keys are
-  // prefixed "el:" so the summary route knows which wiki to ask.
-  const lang = /[Ͱ-Ͽἀ-῿]/.test(q) ? "el" : "en";
-  const url = new URL(`https://${lang}.wikipedia.org/w/rest.php/v1/search/page`);
+  const url = new URL("https://en.wikipedia.org/w/rest.php/v1/search/page");
   url.searchParams.set("q", q);
   url.searchParams.set("limit", "6");
 
@@ -41,7 +37,7 @@ export async function GET(request: NextRequest) {
     const pages: WikiSearchPage[] = data.pages ?? [];
 
     const results = pages.map((p) => ({
-      key: lang === "el" ? `el:${p.key}` : p.key,
+      key: p.key,
       title: p.title,
       description: p.description ?? null,
       thumbnailUrl: p.thumbnail ? `https:${p.thumbnail.url}` : null,

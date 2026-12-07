@@ -15,10 +15,7 @@ export async function GET(request: NextRequest) {
   }
 
   try {
-    // "el:"-prefixed keys come from a Greek search (see the search route).
-    const lang = key.startsWith("el:") ? "el" : "en";
-    const title = lang === "el" ? key.slice(3) : key;
-    const res = await fetch(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`, {
+    const res = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(key)}`, {
       headers: { "User-Agent": USER_AGENT },
     });
     if (!res.ok) {

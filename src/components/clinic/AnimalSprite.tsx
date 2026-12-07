@@ -30,7 +30,6 @@ export function AnimalSprite({
   state = "idle",
   className = "",
   preload = false,
-  unoptimized = true,
 }: {
   caseId: string;
   ageClass?: string;
@@ -39,10 +38,6 @@ export function AnimalSprite({
   /** The one sprite above the fold (the active case on the bed) - skips the
    * lazy-load so it never pops in after the scene has painted. */
   preload?: boolean;
-  /** Serve the PNG as-is instead of through the image optimizer. On by
-   * default: the optimizer fetches local files without her login cookie,
-   * gets the password redirect and the portrait comes out broken. */
-  unoptimized?: boolean;
 }) {
   if (PORTRAITS.has(caseId)) {
     return (
@@ -54,7 +49,6 @@ export function AnimalSprite({
           height={512}
           className="h-full w-full object-contain"
           preload={preload}
-          unoptimized={unoptimized}
           loading={preload ? undefined : "lazy"}
           sizes="(max-width: 640px) 40vw, 220px"
         />

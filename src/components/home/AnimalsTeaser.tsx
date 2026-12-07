@@ -6,9 +6,8 @@ import { DachshundReveal } from "@/components/animals/DachshundReveal";
 import { CuteCorner } from "@/components/animals/CuteCorner";
 
 /** Home's daily dose of the Animals section: the weekly dachshund reveal (on
- * its one unpredictable day) plus the daily cute-animal photo. On desktop
- * the two sit side by side as a pair of plates; on a normal day the cute
- * corner stands alone at a reading width. */
+ * its one unpredictable day) plus the daily cute-animal photo, so both show
+ * up on the front page and not just inside /animals. */
 export function AnimalsTeaser() {
   const [dachshundToday, setDachshundToday] = useState<boolean | null>(null);
 
@@ -20,11 +19,7 @@ export function AnimalsTeaser() {
   }, []);
 
   return (
-    <div
-      className={`grid gap-14 ${
-        dachshundToday ? "lg:grid-cols-2 lg:items-start" : "mx-auto w-full lg:max-w-[640px]"
-      }`}
-    >
+    <div className="flex flex-col gap-3">
       {dachshundToday && <DachshundReveal />}
       <CuteCorner />
     </div>

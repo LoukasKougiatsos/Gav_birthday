@@ -1,5 +1,4 @@
 import memoriesData from "@/content/memories.json";
-import memoryTwists from "@/content/memoryTwists.json";
 import { hashString, dailySeed } from "@/lib/seed";
 import { getItem, setItem } from "@/lib/storage";
 
@@ -56,20 +55,6 @@ export function memoryOfTheDay(date: Date = new Date()): Memory | null {
   const local = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate());
   const dayIndex = Math.max(0, Math.round((local - ROTATION_START) / DAY_MS));
   return cycleOrder(Math.floor(dayIndex / n))[dayIndex % n];
-}
-
-/**
- * From the second pass through the pool onward, a memory shows its funny
- * Gemini twist (public/memories/twists, made by
- * scripts/generate-memory-twist.mjs) instead of the original photo, when one
- * exists. The first pass always shows the real photos.
- */
-export function memoryImageOfTheDay(memory: Memory, date: Date = new Date()): string | undefined {
-  const n = ALL_MEMORIES.length;
-  const local = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate());
-  const dayIndex = Math.max(0, Math.round((local - ROTATION_START) / DAY_MS));
-  const twist = (memoryTwists as Record<string, string>)[memory.id];
-  return n > 0 && dayIndex >= n && twist ? twist : memory.image;
 }
 
 // --- Dismiss/reopen for today's card --------------------------------------

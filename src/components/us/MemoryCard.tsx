@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import {
   memoryOfTheDay,
-  memoryImageOfTheDay,
   isTodaysMemoryDismissed,
   dismissTodaysMemory,
   reopenTodaysMemory,
@@ -42,10 +41,10 @@ export function MemoryCard() {
       {today && !dismissed && (
         <Card tone="blossom" className="flex flex-col gap-2">
           <p className="font-display text-sm font-semibold text-clay">Ανάμνηση της ημέρας</p>
-          {memoryImageOfTheDay(today) && (
+          {today.image && (
             // eslint-disable-next-line @next/next/no-img-element -- static file under public/, arbitrary aspect ratio
             <img
-              src={memoryImageOfTheDay(today)}
+              src={today.image}
               alt={today.title}
               className="max-h-72 w-full rounded-2xl bg-white/40 object-cover"
             />

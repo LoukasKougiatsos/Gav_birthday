@@ -21,7 +21,6 @@ import { dailySeed } from "@/lib/seed";
 import { Card } from "@/components/ui/Card";
 import { SetupNotice } from "@/components/ui/SetupNotice";
 import { WateringCalendar } from "@/components/plants/WateringCalendar";
-import { BalconyScene } from "@/components/plants/BalconyScene";
 
 const PLACEMENT_EL: Record<PlantPlacement, string> = { outdoor: "Έξω", indoor: "Μέσα", balcony: "Μπαλκόνι" };
 const STATUS_TONE: Record<string, "sage" | "sun" | "terracotta"> = { fine: "sage", soon: "sun", thirsty: "terracotta" };
@@ -178,12 +177,6 @@ export function PlantsView() {
         <p className="font-display text-xl font-semibold text-clay">Κήπος</p>
         <p className="text-sm text-ink/60">Τα φυτά μας, πότε θέλουν πότισμα.</p>
       </div>
-
-      <BalconyScene
-        garden={garden}
-        anyThirsty={garden.some((p) => computeWateringPlan(p, weatherWeek).status === "thirsty")}
-        className="overflow-hidden rounded-2xl border border-sand"
-      />
 
       {!coords && (
         <Card tone="sky">

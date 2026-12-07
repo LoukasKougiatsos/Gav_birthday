@@ -37,7 +37,6 @@ in a committed file - `.env.local` never leaves your machine.
 | `NEXT_PUBLIC_VAPID_PUBLIC_KEY` | Recommended | Push notifications (see below) - daily reminders to her, activity pings to you | Generate once, see below |
 | `VAPID_PRIVATE_KEY` | Recommended | Same as above - pairs with the public key, keep this one secret | Generate once, see below |
 | `CRON_SECRET` | Recommended | Authenticates Vercel's daily reminder cron job so nobody else can trigger it | Any random string - see below |
-| `ANTHROPIC_API_KEY` | Recommended | Lets the Sunday cron job ask Claude for the Mind page's weekly summary (her moods, tags and journal for the week are sent to the Claude API). Without it the page falls back to a simple built-in summary | console.anthropic.com → API keys |
 
 Every optional key already has a value in your local `.env.local` - copy those
 same values into Vercel if you want those features working in production too.
