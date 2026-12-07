@@ -1,6 +1,6 @@
 {
   "disclaimer": "Curated for a specific vibe - modern, chef-driven, stylish-but-unstuffy spots in the spirit of Myoko (Glyfada) and Akra (Pangrati): creative/fusion cooking, small plates, natural wine, specialty bakeries. Not traditional tavernas, not white-tablecloth tasting menus. Each entry was found in a named 2025-2026 food-press source (see 'source'); coordinates are from OpenStreetMap - exact where the venue itself is mapped, street-level otherwise. Refreshed weekly by a scheduled agent (see DEPLOY.md). ALREADY BEEN - never add these back: Akra (Pangrati).",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "places": [
     {
       "id": "myoko-glyfada",
@@ -482,6 +482,32 @@
       "neighborhood": "Πλάκα",
       "source": "MICHELIN Guide Athens-Thessaloniki-Santorini 2027 (Main Selection); Απόλλωνος 4, Πλάκα.",
       "addedAt": "2026-11-30"
+    },
+    {
+      "id": "plyta-pagkrati",
+      "name": "Plyta",
+      "nameEl": "Πλυτά",
+      "category": "restaurant",
+      "lat": 37.95878,
+      "lon": 23.7408,
+      "radius": "short_drive",
+      "description": "Το νέο στέκι σεφ από τα Akra και το Cookoovaya, σε πλατεία κοντά στο Παγκράτι: τίμια ελληνική κουζίνα πάνω από κάρβουνο και ξύλο, σε αισθητική παλιού γειτονιάς καφενείου - ντοματοσαλάτα, σκορδαλιά, ωμές γαρίδες Κοιλάδας και γαλακτομπούρεκο για το τέλος.",
+      "neighborhood": "Παγκράτι (Άγιος Αρτέμιος)",
+      "source": "Athens Insider 'Plyta: Honest Cuisine Made with Love' (1.12.2025); Protothema 'Plyta in Pagkrati: Food for Everyone in the Atmosphere of a Traditional Cafe' (15.1.2026); Athens Voice feature on Plyta, Αμβροσίου Πλυτά 1-3, Αθήνα. Coordinates are street-level (square).",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "ydoron-monastiraki",
+      "name": "Ydoron",
+      "nameEl": "Ydoron",
+      "category": "restaurant",
+      "lat": 37.97705,
+      "lon": 23.72472,
+      "radius": "short_drive",
+      "description": "Νέου τύπου ψαράδικο στην Ερμού, μέσα σε διατηρητέο αρχοντικό: ο σεφ Νίκος Αποστολάκης ωριμάζει το ψάρι σαν κρέας, υπό ελεγχόμενη θερμοκρασία και υγρασία, και το σερβίρει από καρότσι στο τραπέζι - δοκίμασε σπαθωμένο ξιφία ωριμασμένο 30 μέρες.",
+      "neighborhood": "Μοναστηράκι",
+      "source": "FNL Guide 'Ydoron: Where Fish Is Given the Time It Deserves' (2.2.2026), Ερμού 92-94, Αθήνα.",
+      "addedAt": "2026-12-07"
     }
   ]
 }
