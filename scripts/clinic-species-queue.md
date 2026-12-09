@@ -97,8 +97,8 @@ rules) so the list never runs dry.
 - [x] normal | reptile | Leopard Snake | juvenile
 - [x] normal | reptile | Moorish Gecko | juvenile
 - [x] normal | reptile | Balkan Wall Lizard | juvenile
-- [ ] rare | marine | Sperm Whale | juvenile (calf) — Gemini image quota exhausted mid-run, carried over
-- [ ] rare | mammal | Snow Leopard | juvenile (cub) — Gemini image quota exhausted mid-run, carried over
+- [x] rare | marine | Sperm Whale | juvenile (calf)
+- [x] rare | mammal | Snow Leopard | juvenile (cub)
 
 ## Week of 2026-12-02
 
@@ -106,26 +106,46 @@ rules) so the list never runs dry.
 - [x] normal | reptile | Dahl's Whip Snake | juvenile
 - [!] normal | marine | Long-finned Pilot Whale | juvenile (calf) — occurrence in Greek seas is unconfirmed/considered an erroneous historical record (Pelagos/HCMR review), not a realistic Greek rescue-centre patient
 - [!] normal | bird | Common Nightingale | fledgling — portrait kept leaving an un-keyed white gap near the legs after 3 attempts
-- [ ] normal | mammal | Eurasian Harvest Mouse | juvenile — Gemini image quota exhausted mid-run, carried over
+- [!] normal | mammal | Eurasian Harvest Mouse | juvenile — no reliable Greek common name found (no Greek Wikipedia article; only a very marginal, Cloudflare-blocked regional source) and no real hand-rearing protocol available for this species; also too marginal a Greek rescue-centre patient (only a handful of historical records in NE Greece)
 - [ ] rare | reptile | Milos Viper | juvenile
 - [ ] rare | mammal | Giant Panda | juvenile (cub)
 
 ## Week of 2026-12-09
 
 - [!] normal | reptile | Balkan Agama | juvenile — not a recognized species; no lizard is standardly called "Balkan Agama" in English or Greek sources (closest real species, Stellagama stellio, is called the starred agama/hardun)
-- [ ] normal | reptile | Erhard's Wall Lizard | juvenile
+- [!] normal | reptile | Erhard's Wall Lizard | juvenile — no reliable, distinct Greek common name found; iNaturalist only gives the generic, ambiguous "Σιλιβούτι" shared with other Podarcis species, and no Greek Wikipedia article or field-guide-specific name was found
 - [!] normal | marine | Common Minke Whale | juvenile (calf) — not a realistic Greek rescue-centre patient; no resident Mediterranean population, with only one or two historical stranding records in Greece ever (same issue as the Long-finned Pilot Whale entry above)
-- [ ] normal | bird | European Goldfinch | fledgling
-- [ ] normal | mammal | European Wildcat | juvenile
+- [x] normal | bird | European Goldfinch | fledgling
+- [x] normal | mammal | European Wildcat | juvenile
 - [ ] rare | mammal | Eurasian Otter | juvenile
 - [ ] rare | bird | African Penguin | juvenile
 
 ## Week of 2026-12-16
 
-- [ ] normal | reptile | Snake-eyed Skink | juvenile
-- [ ] normal | bird | Eurasian Jay | fledgling
-- [ ] normal | bird | European Serin | fledgling
-- [ ] normal | mammal | Least Weasel | juvenile
+- [x] normal | reptile | Snake-eyed Skink | juvenile
+- [!] normal | bird | Eurasian Jay | fledgling — the correct Greek Wikipedia name for this species, "Κίσσα", duplicates the display name already used by the existing Eurasian Magpie case (the magpie's real Greek name is "Καρακάξα"; the existing case appears to have the jay's name)
+- [x] normal | bird | European Serin | fledgling
+- [x] normal | mammal | Least Weasel | juvenile
 - [ ] normal | mammal | European Mole | juvenile
 - [ ] rare | bird | Red-breasted Goose | juvenile
 - [ ] rare | marine | Hawksbill Sea Turtle | nestling (hatchling)
+
+## Week of 2026-12-23
+
+- [ ] normal | reptile | Ocellated Skink | juvenile
+- [ ] normal | reptile | Eurasian Blind Snake | juvenile
+- [ ] normal | marine | Cuvier's Beaked Whale | juvenile (calf)
+- [ ] normal | bird | Common Chaffinch | fledgling
+- [ ] normal | mammal | Red Deer | nestling (fawn)
+- [ ] rare | bird | Cinereous Vulture | juvenile
+- [ ] rare | mammal | Mountain Gorilla | nestling (infant)
+
+## Week of 2026-12-30
+
+- [ ] normal | reptile | Peloponnese Slow Worm | juvenile
+- [ ] normal | reptile | Starred Agama | juvenile
+- [ ] normal | reptile | European Cat Snake | juvenile
+- [ ] normal | bird | Cirl Bunting | fledgling
+- [ ] normal | mammal | Lesser White-toothed Shrew | juvenile
+- [ ] rare | marine | Pygmy Sperm Whale | juvenile (calf)
+- [ ] rare | reptile | Komodo Dragon | juvenile

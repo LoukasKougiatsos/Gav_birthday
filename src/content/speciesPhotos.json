@@ -202,6 +202,13 @@
     "taxonName": "Merops apiaster",
     "source": "https://www.inaturalist.org/photos/70043412"
   },
+  "european-goldfinch-fledgling": {
+    "attribution": "(c) Antti Henttonen, some rights reserved (CC BY-NC), uploaded by Antti Henttonen",
+    "license": "cc-by-nc",
+    "taxonId": 9398,
+    "taxonName": "Carduelis carduelis",
+    "source": "https://www.inaturalist.org/photos/369311714"
+  },
   "european-legless-lizard-juvenile": {
     "attribution": "(c) Ingmar van der Brugge, some rights reserved (CC BY-NC-ND), uploaded by Ingmar van der Brugge",
     "license": "cc-by-nc-nd",
@@ -222,6 +229,20 @@
     "taxonId": 13094,
     "taxonName": "Erithacus rubecula",
     "source": "https://www.inaturalist.org/photos/104940884"
+  },
+  "european-serin-fledgling": {
+    "attribution": "(c) brian fisher, some rights reserved (CC BY-NC), uploaded by brian fisher",
+    "license": "cc-by-nc",
+    "taxonId": 9236,
+    "taxonName": "Serinus serinus",
+    "source": "https://www.inaturalist.org/photos/71763707"
+  },
+  "european-wildcat-juvenile": {
+    "attribution": "(c) Museo di Storia Naturale della Maremma, some rights reserved (CC BY-NC), uploaded by Museo di Storia Naturale della Maremma",
+    "license": "cc-by-nc",
+    "taxonId": 922459,
+    "taxonName": "Felis silvestris",
+    "source": "https://www.inaturalist.org/photos/46717348"
   },
   "feral-pigeon-juvenile": {
     "attribution": "(c) Birds of Gilgit-Baltistan, some rights reserved (CC BY-SA)",
@@ -313,6 +334,13 @@
     "taxonId": 146280,
     "taxonName": "Mediodactylus kotschyi",
     "source": "https://www.inaturalist.org/photos/533004014"
+  },
+  "least-weasel-juvenile": {
+    "attribution": "(c) alexander_semenov, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "taxonId": 569428,
+    "taxonName": "Mustela nivalis",
+    "source": "https://www.inaturalist.org/photos/359966114"
   },
   "leopard-snake-juvenile": {
     "attribution": "(c) Gert Jan Verspui, some rights reserved (CC BY-NC), uploaded by Gert Jan Verspui",
@@ -432,6 +460,27 @@
     "taxonId": 41526,
     "taxonName": "Delphinus delphis",
     "source": "https://www.inaturalist.org/photos/316909109"
+  },
+  "snake-eyed-skink-juvenile": {
+    "attribution": "(c) Leonid A. Neymark, some rights reserved (CC BY-NC), uploaded by Leonid A. Neymark",
+    "license": "cc-by-nc",
+    "taxonId": 73585,
+    "taxonName": "Ablepharus kitaibelii",
+    "source": "https://www.inaturalist.org/photos/48964054"
+  },
+  "snow-leopard-cub-juvenile": {
+    "attribution": "(c) Tambako The Jaguar, some rights reserved (CC BY-ND)",
+    "license": "cc-by-nd",
+    "taxonId": 74831,
+    "taxonName": "Panthera uncia",
+    "source": "https://www.inaturalist.org/photos/16308659"
+  },
+  "sperm-whale-calf-juvenile": {
+    "attribution": "(c) Wayne and Pam Osborn, some rights reserved (CC BY-NC), uploaded by Wayne and Pam Osborn",
+    "license": "cc-by-nc",
+    "taxonId": 74890,
+    "taxonName": "Physeter macrocephalus",
+    "source": "https://www.inaturalist.org/photos/255460036"
   },
   "stone-marten-kit-juvenile": {
     "attribution": "(c) janconl, some rights reserved (CC BY-NC-SA), uploaded by janconl",
