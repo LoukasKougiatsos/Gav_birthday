@@ -1,6 +1,6 @@
 {
   "disclaimer": "Curated for a specific vibe - modern, chef-driven, stylish-but-unstuffy spots in the spirit of Myoko (Glyfada) and Akra (Pangrati): creative/fusion cooking, small plates, natural wine, specialty bakeries. Not traditional tavernas, not white-tablecloth tasting menus. Each entry was found in a named 2025-2026 food-press source (see 'source'); coordinates are from OpenStreetMap - exact where the venue itself is mapped, street-level otherwise. Refreshed weekly by a scheduled agent (see DEPLOY.md). ALREADY BEEN - never add these back: Akra (Pangrati).",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "places": [
     {
       "id": "myoko-glyfada",
@@ -65,32 +65,6 @@
       "description": "Προσεγμένη μεσογειακή κουζίνα του Χριστόφορου Πέσκια - αρνί με φινέτσα, ψάρι με εποχικές σάλτσες και ωραία λίστα ελληνικών κρασιών.",
       "neighborhood": "Γλυφάδα",
       "source": "Cookout.gr 'Τα νέα στέκια της Γλυφάδας' (Laodikis 31). Coordinates are street-level.",
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "pino-glyfada",
-      "name": "Pino",
-      "nameEl": "Pino",
-      "category": "restaurant",
-      "lat": 37.86523,
-      "lon": 23.74998,
-      "radius": "short_drive",
-      "description": "Ιταλική trattoria με τις παιδικές συνταγές του Luca Piscazzi: burrata με σύκα, cacio e pepe με γαρίδες, λεπτή πίτσα.",
-      "neighborhood": "Γλυφάδα",
-      "source": "Cookout.gr 'Τα νέα στέκια της Γλυφάδας' (Kyprou 18). Coordinates are street-level.",
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "anapsyktirio-glyfada",
-      "name": "ANA Ψ KTIRIO",
-      "nameEl": "Αναψυκτήριο",
-      "category": "restaurant",
-      "lat": 37.86192,
-      "lon": 23.75464,
-      "radius": "short_drive",
-      "description": "All-day με νοσταλγία για τα '90s - vintage παιχνίδια, ρετρό ταινίες, κοκτέιλ και comfort food. Από τα πιο αγαπημένα ανοίγματα της χρονιάς.",
-      "neighborhood": "Γλυφάδα",
-      "source": "Athinorama 'New restaurants and bars 2026'; Cookout.gr (Kyprou 74). Coordinates are street-level.",
       "addedAt": "2026-09-23"
     },
     {
@@ -508,6 +482,45 @@
       "neighborhood": "Μοναστηράκι",
       "source": "FNL Guide 'Ydoron: Where Fish Is Given the Time It Deserves' (2.2.2026), Ερμού 92-94, Αθήνα.",
       "addedAt": "2026-12-07"
+    },
+    {
+      "id": "pharaoh-exarchia",
+      "name": "Pharaoh",
+      "nameEl": "Pharaoh",
+      "category": "restaurant",
+      "lat": 37.98704,
+      "lon": 23.73069,
+      "radius": "short_drive",
+      "description": "Στέκι φυσικού κρασιού στα Εξάρχεια όπου όλη η κουζίνα περνάει από τη φωτιά - ξύλο αντί για γκάζι ή ρεύμα, πάνω από 400 ετικέτες φυσικού κρασιού και βινύλια στο πικάπ. Νέο Bib Gourmand του Michelin.",
+      "neighborhood": "Εξάρχεια",
+      "source": "MICHELIN Guide 'Athens: Top Restaurants to Savor the Finest Greek Wines' (20.5.2026); Falstaff Wine Bar Awards 2026; bartsboekje.com feature (7.2026), Σολωμού 54, Εξάρχεια.",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "birdman-syntagma",
+      "name": "Birdman",
+      "nameEl": "Birdman",
+      "category": "bar",
+      "lat": 37.97465,
+      "lon": 23.73236,
+      "radius": "short_drive",
+      "description": "Ιαπωνικό pub του σεφ Άρη Βεζενέ (του ίδιου πίσω από το Ekiben) κοντά στο Σύνταγμα - yakitori στα κάρβουνα, nigiri και κοκτέιλ σε σκοτεινή, ζεστή ατμόσφαιρα. Δύσκολο να κλείσεις τραπέζι, αλλά αξίζει τον κόπο.",
+      "neighborhood": "Σύνταγμα",
+      "source": "FNL Guide / Travel.gr 'FNL Awards 2026: Every Restaurant That Matters in Athens and Thessaloniki Right Now'; thisisathens.org listing, Σκουφού 2, Αθήνα.",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "abra-ovata-vouliagmeni",
+      "name": "Abra Ovata",
+      "nameEl": "Abra Ovata",
+      "category": "restaurant",
+      "lat": 37.80773,
+      "lon": 23.78571,
+      "radius": "short_drive",
+      "description": "Εστιατόριο-μπαρ πάνω στη Λίμνη Βουλιαγμένης, όπου ο σεφ Τζον Σκοτίδας ενώνει ασιατικές και λατινοαμερικάνικες αναφορές με ελληνικά υλικά - paella με ελληνική ταυτότητα, φρέσκο ψάρι της ημέρας και σκηνικό σχεδιασμένο από τη Zeus+Dione.",
+      "neighborhood": "Βουλιαγμένη",
+      "source": "FNL Guide / Travel.gr 'FNL Awards 2026: Every Restaurant That Matters in Athens and Thessaloniki Right Now'; Falstaff restaurant profile; Athens Voice & tovima.com features on Abra Ovata, Λίμνη Βουλιαγμένης, Βουλιαγμένη. Coordinates are approximate (lake landmark - no exact street address found).",
+      "addedAt": "2026-12-14"
     }
   ]
 }
