@@ -97,6 +97,13 @@
     "taxonName": "Streptopelia decaocto",
     "source": "https://www.inaturalist.org/photos/100117501"
   },
+  "common-chaffinch-fledgling": {
+    "attribution": "(c) Jonny Andrews, some rights reserved (CC BY-NC), uploaded by Jonny Andrews",
+    "license": "cc-by-nc",
+    "taxonId": 10070,
+    "taxonName": "Fringilla coelebs",
+    "source": "https://www.inaturalist.org/photos/151143058"
+  },
   "common-kestrel-juvenile": {
     "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
     "license": "cc-by-nc",
@@ -117,6 +124,13 @@
     "taxonId": 4270,
     "taxonName": "Phalacrocorax carbo",
     "source": "https://www.inaturalist.org/photos/141367445"
+  },
+  "cuviers-beaked-whale-calf-juvenile": {
+    "attribution": "(c) Luke Foster, certains droits réservés (CC BY-NC), publiées par Luke Foster",
+    "license": "cc-by-nc",
+    "taxonId": 41428,
+    "taxonName": "Ziphius cavirostris",
+    "source": "https://www.inaturalist.org/photos/211526713"
   },
   "dahls-whip-snake-juvenile": {
     "attribution": "(c) Bart, some rights reserved (CC BY), uploaded by Bart",
@@ -167,6 +181,13 @@
     "taxonName": "Turdus merula",
     "source": "https://www.inaturalist.org/photos/356885346"
   },
+  "eurasian-blind-snake-juvenile": {
+    "attribution": "(c) Valentina Volkova, niektoré práva vyhradené (CC BY-NC), uploaded by Valentina Volkova",
+    "license": "cc-by-nc",
+    "taxonId": 514727,
+    "taxonName": "Xerotyphlops vermicularis",
+    "source": "https://www.inaturalist.org/photos/72775890"
+  },
   "eurasian-hoopoe-fledgling": {
     "attribution": "(c) Andrej Chudý, some rights reserved (CC BY-NC-SA)",
     "license": "cc-by-nc-sa",
@@ -216,6 +237,13 @@
     "taxonName": "Pseudopus apodus",
     "source": "https://www.inaturalist.org/photos/264866176"
   },
+  "european-mole-juvenile": {
+    "attribution": "(c) Bogdan V. Kryzhatyuk, some rights reserved (CC BY-NC-SA), uploaded by Bogdan V. Kryzhatyuk",
+    "license": "cc-by-nc-sa",
+    "taxonId": 46970,
+    "taxonName": "Talpa europaea",
+    "source": "https://www.inaturalist.org/photos/79276172"
+  },
   "european-pond-turtle-juvenile": {
     "attribution": "(c) Laurent Barthe, some rights reserved (CC BY-NC), uploaded by Laurent Barthe",
     "license": "cc-by-nc",
@@ -264,6 +292,13 @@
     "taxonId": 30237,
     "taxonName": "Elaphe quatuorlineata",
     "source": "https://www.inaturalist.org/photos/41982062"
+  },
+  "giant-panda-cub-juvenile": {
+    "attribution": "(c) Joachim S. Müller, some rights reserved (CC BY-NC-SA)",
+    "license": "cc-by-nc-sa",
+    "taxonId": 41659,
+    "taxonName": "Ailuropoda melanoleuca",
+    "source": "https://www.inaturalist.org/photos/150277588"
   },
   "golden-jackal-juvenile": {
     "attribution": "(c) Balaji Venkatesh Sivaramakrishnan, some rights reserved (CC BY-NC-SA)",
@@ -391,6 +426,13 @@
     "taxonName": "Chamaeleo chamaeleon",
     "source": "https://www.inaturalist.org/photos/670567"
   },
+  "milos-viper-juvenile": {
+    "attribution": "(c) Gert Jan Verspui, niektoré práva vyhradené (CC BY-NC), uploaded by Gert Jan Verspui",
+    "license": "cc-by-nc",
+    "taxonId": 1403216,
+    "taxonName": "Macrovipera lebetinus schweizeri",
+    "source": "https://www.inaturalist.org/photos/61072764"
+  },
   "monk-seal-pup-juvenile": {
     "attribution": "(c) Yiannis Banakakis, some rights reserved (CC BY-NC), uploaded by Yiannis Banakakis",
     "license": "cc-by-nc",
@@ -404,6 +446,13 @@
     "taxonId": 33602,
     "taxonName": "Tarentola mauritanica",
     "source": "https://www.inaturalist.org/photos/122821734"
+  },
+  "ocellated-skink-juvenile": {
+    "attribution": "(c) Mason Salem, niektoré práva vyhradené (CC BY-NC), uploaded by Mason Salem",
+    "license": "cc-by-nc",
+    "taxonId": 53645,
+    "taxonName": "Chalcides ocellatus",
+    "source": "https://www.inaturalist.org/photos/249854786"
   },
   "pine-marten-juvenile": {
     "attribution": "(c) tpa63, some rights reserved (CC BY-NC)",

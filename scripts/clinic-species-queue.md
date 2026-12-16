@@ -107,8 +107,8 @@ rules) so the list never runs dry.
 - [!] normal | marine | Long-finned Pilot Whale | juvenile (calf) — occurrence in Greek seas is unconfirmed/considered an erroneous historical record (Pelagos/HCMR review), not a realistic Greek rescue-centre patient
 - [!] normal | bird | Common Nightingale | fledgling — portrait kept leaving an un-keyed white gap near the legs after 3 attempts
 - [!] normal | mammal | Eurasian Harvest Mouse | juvenile — no reliable Greek common name found (no Greek Wikipedia article; only a very marginal, Cloudflare-blocked regional source) and no real hand-rearing protocol available for this species; also too marginal a Greek rescue-centre patient (only a handful of historical records in NE Greece)
-- [ ] rare | reptile | Milos Viper | juvenile
-- [ ] rare | mammal | Giant Panda | juvenile (cub)
+- [x] rare | reptile | Milos Viper | juvenile
+- [x] rare | mammal | Giant Panda | juvenile (cub)
 
 ## Week of 2026-12-09
 
@@ -126,16 +126,16 @@ rules) so the list never runs dry.
 - [!] normal | bird | Eurasian Jay | fledgling — the correct Greek Wikipedia name for this species, "Κίσσα", duplicates the display name already used by the existing Eurasian Magpie case (the magpie's real Greek name is "Καρακάξα"; the existing case appears to have the jay's name)
 - [x] normal | bird | European Serin | fledgling
 - [x] normal | mammal | Least Weasel | juvenile
-- [ ] normal | mammal | European Mole | juvenile
+- [x] normal | mammal | European Mole | juvenile
 - [ ] rare | bird | Red-breasted Goose | juvenile
 - [ ] rare | marine | Hawksbill Sea Turtle | nestling (hatchling)
 
 ## Week of 2026-12-23
 
-- [ ] normal | reptile | Ocellated Skink | juvenile
-- [ ] normal | reptile | Eurasian Blind Snake | juvenile
-- [ ] normal | marine | Cuvier's Beaked Whale | juvenile (calf)
-- [ ] normal | bird | Common Chaffinch | fledgling
+- [x] normal | reptile | Ocellated Skink | juvenile
+- [x] normal | reptile | Eurasian Blind Snake | juvenile
+- [x] normal | marine | Cuvier's Beaked Whale | juvenile (calf)
+- [x] normal | bird | Common Chaffinch | fledgling
 - [ ] normal | mammal | Red Deer | nestling (fawn)
 - [ ] rare | bird | Cinereous Vulture | juvenile
 - [ ] rare | mammal | Mountain Gorilla | nestling (infant)
