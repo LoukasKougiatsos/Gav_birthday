@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-21",
   "source": "athinorama.gr/theatre/guide and /theatre/guide/premieres - refreshed weekly by a scheduled agent, see DEPLOY.md",
   "shows": [
     {
@@ -13,19 +13,6 @@
       "status": "running",
       "note": "Ο πιο σκοτεινός Σαίξπηρ σε νέα, πολυμελή παραγωγή σε σκηνοθεσία Κ. Ευαγγελάτου.",
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/89/8942cfcce6d5284b18f89981cf5f3d00_ΜΑΚΜΠΕΘ 1 (1).jpg?quality=81&404=default&v=4"
-    },
-    {
-      "id": "oi-12-enorkoi-2026",
-      "addedAt": "2026-09-18",
-      "title": "Οι 12 ένορκοι",
-      "venue": "Αλκμήνη",
-      "scheduleText": "Πέμ.-Σάβ. 9.30 μ.μ., Κυρ. 6 μ.μ.",
-      "priceText": "Από € 15",
-      "until": "Σε εξέλιξη",
-      "status": "running",
-      "note": "12ος χρόνος για ένα κλασικό δικαστικό δράμα.",
-      "ticketUrl": "https://www.more.com/theater/offer/oi-12-enorkoi-12os-xronos",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/5f/5f2f62b2157c45ff8dea56571094064a.jpg?quality=81&404=default&v=4"
     },
     {
       "id": "ola-lathos-2026",
@@ -54,18 +41,6 @@
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/50/502ccf16560cf2da5fa0d1a79cf2df94_Surano-akropol.9jpg.jpg?quality=81&404=default&v=4"
     },
     {
-      "id": "o-vyssinokipos-2026",
-      "addedAt": "2026-09-18",
-      "title": "Ο βυσσινόκηπος",
-      "venue": "Εθνικό Θέατρο",
-      "scheduleText": "Πέμ.-Σάβ. 8 μ.μ., Κυρ., Τετ. 6 μ.μ.",
-      "priceText": "€ 25-5",
-      "until": "Έως 20/12",
-      "status": "running",
-      "note": "Τσέχωφ στο Εθνικό - μεγάλη παραγωγή, πλέον σε εξέλιξη έως τις 20/12.",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/3e/3ea35987240b4fcd8abf82df4b8b2351.jpg?quality=81&404=default&v=4"
-    },
-    {
       "id": "kokkino-2026",
       "addedAt": "2026-10-06",
       "title": "Κόκκινο",
@@ -84,9 +59,9 @@
       "venue": "Άττις",
       "scheduleText": "Πέμ.-Σάβ. 9 μ.μ., Κυρ. 7 μ.μ.",
       "priceText": "€ 20-15",
-      "until": "Έως 10/1",
+      "until": "Έως 14/3",
       "status": "running",
-      "note": "Ο διεθνώς αναγνωρισμένος Θ. Τερζόπουλος ξαναδιαβάζει τον Σοφοκλή σε μια σκληρή, αφαιρετική εκδοχή - για φίλους του πειραματικού θεάτρου.",
+      "note": "Ο διεθνώς αναγνωρισμένος Θ. Τερζόπουλος ξαναδιαβάζει τον Σοφοκλή σε μια σκληρή, αφαιρετική εκδοχή - η παράσταση παρατάθηκε έως τον Μάρτιο.",
       "ticketUrl": "https://www.more.com/theater/aias-i-trela",
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/ea/ea460fa9be0624062bdb7751802bad89_IMG_0907 resized.jpg?quality=81&404=default&v=4"
     },
@@ -97,7 +72,7 @@
       "venue": "Επί Κολωνώ",
       "scheduleText": "Πέμ., Παρ. 9 μ.μ., Σάβ. 9.15 μ.μ., Κυρ. 6 μ.μ., Τετ. 7.30 μ.μ.",
       "priceText": "€ 18-12",
-      "until": "Έως 30/12",
+      "until": "Σε εξέλιξη",
       "status": "running",
       "note": "Σκοτεινή, καυστική κωμωδία του βραβευμένου Martin McDonagh για δύο αδέλφια σε απομονωμένο ιρλανδικό χωριό.",
       "ticketUrl": "https://www.more.com/theater/i-monaksia-tis-dysis",
@@ -110,9 +85,9 @@
       "venue": "Στέγη Ιδρύματος Ωνάση",
       "scheduleText": "Τετ.-Σάβ. 8.30 μ.μ., Κυρ. 2 μ.μ.",
       "priceText": "€ 43-10",
-      "until": "Έως 13/12",
+      "until": "Σε εξέλιξη",
       "status": "running",
-      "note": "Ο βραβευμένος με Olivier Ρόμπερτ Άικ διασκευάζει τον Οιδίποδα με ελληνικό θίασο - μετά τα sold-out στο Λονδίνο και τη Νέα Υόρκη, αναμένεται μεγάλη ζήτηση.",
+      "note": "Ο βραβευμένος με Olivier Ρόμπερτ Άικ διασκευάζει τον Οιδίποδα με ελληνικό θίασο - μετά τα sold-out στο Λονδίνο και τη Νέα Υόρκη, η παράσταση συνεχίζεται με μεγάλη ζήτηση.",
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/39/398593c063ec2c089eab96db3f486f8a_Oedipus ©Yiorgos Kaplanidis_3.jpg?quality=81&404=default&v=4"
     },
     {
@@ -135,9 +110,9 @@
       "venue": "Δημοτικό Θέατρο Πειραιά",
       "scheduleText": "Τετ., Κυρ. 7 μ.μ., Πέμ.-Παρ. 8.30 μ.μ., Σάβ. 5.30 μ.μ./9 μ.μ.",
       "priceText": "€ 35-15",
-      "until": "Έως 23/12",
+      "until": "Σε εξέλιξη",
       "status": "running",
-      "note": "Ο Άρης Μπινιάρης μεταφέρει στη σκηνή την εμβληματική ταινία του Λαρς φον Τρίερ - πλέον σε εξέλιξη στο Δημοτικό Θέατρο Πειραιά έως τις 23/12.",
+      "note": "Ο Άρης Μπινιάρης μεταφέρει στη σκηνή την εμβληματική ταινία του Λαρς φον Τρίερ - σε εξέλιξη στο Δημοτικό Θέατρο Πειραιά.",
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/8a/8a9c964ace6b6b5a826b3ac0a40196bd_unnamed - 2026-11-27T141509.958.jpg?quality=81&404=default&v=4"
     },
     {
@@ -147,11 +122,11 @@
       "venue": "Κνωσός",
       "scheduleText": "Τετ., Κυρ. 8 μ.μ., Πέμ.-Παρ. 9 μ.μ., Σάβ. 6.30 μ.μ./9.15 μ.μ.",
       "priceText": "€ 18-12",
-      "until": "Έως 20/12",
+      "until": "Έως 25/4",
       "status": "running",
-      "note": "Βραβευμένο σύγχρονο βρετανικό έργο για την εξάρτηση και την επιστροφή στη ζωή - μόλις ανέβηκε στην Κνωσό, ξεχωρίζει για το δυνατό θέμα του.",
+      "note": "Βραβευμένο σύγχρονο βρετανικό έργο για την εξάρτηση και την επιστροφή στη ζωή - παρατάθηκε έως τον Απρίλιο, ξεχωρίζει για το δυνατό θέμα του.",
       "ticketUrl": "https://www.more.com/theater/people-places-things-1",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/11/1138851ffb90a446d9380453e940b769_People Places _ Things _Χρήστος Συμεωνίδης (2).jpg?quality=81&404=default&v=4"
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/02/02e8630c2600c2418d1a5a600b2f6ffb_People Places _ Things _Χρήστος Συμεωνίδης (2).jpg?quality=81&404=default&v=4"
     },
     {
       "id": "poly-kako-gia-to-tipota-2026",
@@ -160,9 +135,9 @@
       "venue": "Εθνικό Θέατρο Rex",
       "scheduleText": "Τετ., Κυρ. 7 μ.μ., Πέμ.-Σάβ. 8.30 μ.μ.",
       "priceText": "€ 20-10",
-      "until": "Πρεμιέρα 16/12",
-      "status": "premiere",
-      "note": "Σαιξπηρική κωμωδία με ζωντανή μουσική σε διασκευή Κ. Ρήγου, στο Εθνικό Θέατρο Rex - κλείσε θέση πριν εξαντληθούν τα εισιτήρια της πρεμιέρας.",
+      "until": "Σε εξέλιξη",
+      "status": "running",
+      "note": "Σαιξπηρική κωμωδία με ζωντανή μουσική σε διασκευή Κ. Ρήγου, πλέον σε εξέλιξη στο Εθνικό Θέατρο Rex.",
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/5c/5c2f140b8201468eed16de7bad40e12c_ΠΟΛΥ ΚΑΚΟ ΓΙΑ ΤΟ ΤΙΠΟΤΑ (6).jpg?quality=81&404=default&v=4"
     },
     {
@@ -172,9 +147,9 @@
       "venue": "Εθνικό Θέατρο",
       "scheduleText": "Τετ., Κυρ. 7 μ.μ., Πέμ.-Σάβ. 8.30 μ.μ.",
       "priceText": "€ 22-12",
-      "until": "Πρεμιέρα 16/12",
-      "status": "premiere",
-      "note": "Ο Μπραμ Στόκερ στο Εθνικό Θέατρο, σε μετάφραση Παπαδιαμάντη και σκηνοθεσία Κ. Ντέλλα - κλείσε θέση έγκαιρα, μεγάλο όνομα σε μεγάλη σκηνή.",
+      "until": "Έως 28/2",
+      "status": "running",
+      "note": "Ο Μπραμ Στόκερ στο Εθνικό Θέατρο, σε μετάφραση Παπαδιαμάντη και σκηνοθεσία Κ. Ντέλλα - πλέον σε εξέλιξη έως το τέλος Φεβρουαρίου.",
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/c3/c3268fd78cdff99bc9082b1bc03377f8_NATIONAL-THEATRE-DRACULA-PRE-PROMO-by-Mike-Rafail-3.jpg?quality=81&404=default&v=4"
     },
     {
@@ -184,10 +159,49 @@
       "venue": "Εθνικό Θέατρο",
       "scheduleText": "Τετ., Κυρ. 8.30 μ.μ., Πέμ.-Σάβ. 6.30 μ.μ.",
       "priceText": "€ 12-5",
-      "until": "Πρεμιέρα 18/12",
-      "status": "premiere",
-      "note": "Σύγχρονο ελληνικό έργο εμπνευσμένο από την Ιλιάδα, επιστρέφει στο Εθνικό Θέατρο για δεύτερη χρονιά - κλείσε εισιτήριο πριν εξαντληθούν οι πρώτες παραστάσεις.",
+      "until": "Έως 10/1",
+      "status": "running",
+      "note": "Σύγχρονο ελληνικό έργο εμπνευσμένο από την Ιλιάδα, επιστρέφει στο Εθνικό Θέατρο για δεύτερη χρονιά - πλέον σε εξέλιξη.",
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/56/56a8aaa7627c43975c21dddc3b842904__DSC0158.jpg?quality=81&404=default&v=4"
+    },
+    {
+      "id": "to-mystirio-tis-irma-vep-2026",
+      "addedAt": "2026-12-21",
+      "title": "Το μυστήριο της Ίρμα Βεπ",
+      "venue": "Ζίνα",
+      "scheduleText": "Κυρ., Τετ. 7.30 μ.μ., Παρ. 9 μ.μ., Σάβ. 6 μ.μ./9 μ.μ.",
+      "priceText": "€ 25-17",
+      "until": "Σε εξέλιξη",
+      "status": "running",
+      "note": "Κλασική αμερικανική κωμωδία-πάστιχο όπου δύο ηθοποιοί ενσαρκώνουν όλους τους ρόλους με αστραπιαίες αλλαγές ενδυμασίας - μικρή σκηνή, αξίζει να κλείσεις θέση έγκαιρα.",
+      "ticketUrl": "https://www.more.com/theater/to-mystirio-tis-irma-bep",
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/f1/f1a9375fd837ba1533e4ac9f13f967c5_irma_v_00056b.jpg?quality=81&404=default&v=4"
+    },
+    {
+      "id": "ena-mikro-mythistorima-2026",
+      "addedAt": "2026-12-21",
+      "title": "Ένα μικρό μυθιστόρημα",
+      "venue": "Ίδρυμα «Μιχάλης Κακογιάννης»",
+      "scheduleText": "Παρ. 9 μ.μ., Σάβ. 6.30 μ.μ./9 μ.μ., Κυρ. 7 μ.μ.",
+      "priceText": "€ 20-15",
+      "until": "Σε εξέλιξη",
+      "status": "running",
+      "note": "Το κύκνειο έργο του Σουηδού Λαρς Νορέν, βασισμένο σε αληθινή ιστορία, σε μια από τις πιο αξιόλογες πρεμιέρες της σεζόν στο Ίδρυμα Κακογιάννη.",
+      "ticketUrl": "https://www.more.com/theater/ena-mikro-mythistorima",
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/2c/2cb5f0c3930b10ed7f3690c24626316e_novel_image_00001.jpg?quality=81&404=default&v=4"
+    },
+    {
+      "id": "o-guros-tou-kosmou-se-80-imeres-2026",
+      "addedAt": "2026-12-21",
+      "title": "Ο γύρος του κόσμου σε 80 ημέρες",
+      "venue": "Μέγαρο Μουσικής",
+      "scheduleText": "Παρ. 18 & 25/12, Δευ. 21 & 28/12, Τρ. 22 & 29/12, Τετ. 23 & 30/12 (3 μ.μ./7 μ.μ.), Σάβ. 19 & 26/12 (12 μ.), Κυρ. 20 & 27/12 (5 μ.μ.)",
+      "priceText": "€ 70-18",
+      "until": "Έως 30/12",
+      "status": "running",
+      "note": "Μπαλέτο εμπνευσμένο από τον Ιούλιο Βερν σε γιορτινή παραγωγή στο Μέγαρο Μουσικής - κλείνει στις 30/12, οπότε κλείσε θέση πριν τελειώσουν οι παραστάσεις των γιορτών.",
+      "ticketUrl": "https://www.more.com/theater/o-gyros-tou-kosmou-se-80-imeres-1",
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/7e/7eca4d62b990d3affa3ce588ac784c1f_ΜΜΑ-26-27-Around-the-world-in80days-KVs5.jpg?quality=81&404=default&v=4"
     }
   ]
 }
