@@ -1,6 +1,6 @@
 {
   "disclaimer": "Curated for a specific vibe - modern, chef-driven, stylish-but-unstuffy spots in the spirit of Myoko (Glyfada) and Akra (Pangrati): creative/fusion cooking, small plates, natural wine, specialty bakeries. Not traditional tavernas, not white-tablecloth tasting menus. Each entry was found in a named 2025-2026 food-press source (see 'source'); coordinates are from OpenStreetMap - exact where the venue itself is mapped, street-level otherwise. Refreshed weekly by a scheduled agent (see DEPLOY.md). ALREADY BEEN - never add these back: Akra (Pangrati).",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-21",
   "places": [
     {
       "id": "myoko-glyfada",
@@ -68,19 +68,6 @@
       "addedAt": "2026-09-23"
     },
     {
-      "id": "bunkok-glyfada",
-      "name": "Bun'kok",
-      "nameEl": "Bun'kok",
-      "category": "bakery",
-      "lat": 37.86478,
-      "lon": 23.76846,
-      "radius": "short_drive",
-      "description": "Μικροαρτοποιείο-καφέ με χειροποίητα buns και cinnamon rolls το πρωί, και κοκτέιλ το βράδυ.",
-      "neighborhood": "Γλυφάδα",
-      "source": "Cookout.gr 'Τα νέα στέκια της Γλυφάδας' (D. Gounari 47). Coordinates are street-level.",
-      "addedAt": "2026-09-23"
-    },
-    {
       "id": "ex-machina-pagrati",
       "name": "Ex Machina",
       "nameEl": "Ex Machina",
@@ -91,19 +78,6 @@
       "description": "Ασιατικά και μεσογειακά σε ελεύθερο παιχνίδι - μια κουζίνα-παιδική χαρά στο Παγκράτι, για όταν θέλεις κάτι που δεν έχεις ξαναφάει.",
       "neighborhood": "Παγκράτι",
       "source": "Travel.gr 'The 27 Restaurants Making Athens One of Europe's Most Interesting Cities to Eat' 2026 (Empedokleous 34).",
-      "addedAt": "2026-09-23"
-    },
-    {
-      "id": "paf-pagrati",
-      "name": "PAF - Pizza, Aperitivo, Focaccia",
-      "nameEl": "PAF",
-      "category": "bar",
-      "lat": 37.9665,
-      "lon": 23.7485,
-      "radius": "short_drive",
-      "description": "Αισθητικό pizza bar στην πλατεία Βαρνάβα - πίτσα, φοκάτσια και aperitivo, για μια χαλαρή αρχή της βραδιάς.",
-      "neighborhood": "Παγκράτι",
-      "source": "Athinorama 'New restaurants and bars 2026' (Varnava Square). Coordinates approximate to the square.",
       "addedAt": "2026-09-23"
     },
     {
@@ -521,6 +495,32 @@
       "neighborhood": "Βουλιαγμένη",
       "source": "FNL Guide / Travel.gr 'FNL Awards 2026: Every Restaurant That Matters in Athens and Thessaloniki Right Now'; Falstaff restaurant profile; Athens Voice & tovima.com features on Abra Ovata, Λίμνη Βουλιαγμένης, Βουλιαγμένη. Coordinates are approximate (lake landmark - no exact street address found).",
       "addedAt": "2026-12-14"
+    },
+    {
+      "id": "asemi-exarchia",
+      "name": "Asemi",
+      "nameEl": "Asemi",
+      "category": "restaurant",
+      "lat": 37.98269,
+      "lon": 23.73678,
+      "radius": "short_drive",
+      "description": "Δημιουργική κουζίνα του σεφ Στάθη Χρηστίδη στην Ασκληπιού - ελληνικά υλικά συναντούν ασιατικές και μεσογειακές αναφορές σε πιάτα φτιαγμένα για μοίρασμα, σε ανεπιτήδευτο χώρο με ανοιχτή κουζίνα και μακριά τραπέζια σαν μοναστηριού.",
+      "neighborhood": "Εξάρχεια",
+      "source": "Athinorama.gr 'Τα νέα εστιατόρια και νέα μπαρ στην Αθήνα' (16.12.2026), Ασκληπιού 22, Εξάρχεια.",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "argi-pagkrati",
+      "name": "Argi",
+      "nameEl": "Argi",
+      "category": "bar",
+      "lat": 37.9667,
+      "lon": 23.74535,
+      "radius": "short_drive",
+      "description": "Ολοήμερο στέκι τριών φίλων στο Παγκράτι - πρωινό και καφές το πρωί, φοκάτσια το μεσημέρι και δημιουργικά πιατάκια, κρασιά και κοκτέιλ το βράδυ, σε ζεστή, φιλική ατμόσφαιρα με καλή μουσική.",
+      "neighborhood": "Παγκράτι",
+      "source": "Athinorama.gr 'Τα νέα εστιατόρια και νέα μπαρ στην Αθήνα' (16.12.2026), Ευφράνορος 22-24, Παγκράτι.",
+      "addedAt": "2026-12-21"
     }
   ]
 }
