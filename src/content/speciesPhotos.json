@@ -90,6 +90,13 @@
     "taxonName": "Mauremys rivulata",
     "source": "https://www.inaturalist.org/photos/12596407"
   },
+  "cirl-bunting-fledgling": {
+    "attribution": "(c) Paco Gómez, some rights reserved (CC BY-SA)",
+    "license": "cc-by-sa",
+    "taxonId": 9192,
+    "taxonName": "Emberiza cirlus",
+    "source": "https://www.inaturalist.org/photos/52767308"
+  },
   "collared-dove-juvenile": {
     "attribution": "(c) mattecasti, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
@@ -202,6 +209,13 @@
     "taxonName": "Pica pica",
     "source": "https://www.inaturalist.org/photos/103446096"
   },
+  "eurasian-otter-cub-juvenile": {
+    "attribution": "(c) Cloudtail the Snow Leopard, some rights reserved (CC BY-NC-ND)",
+    "license": "cc-by-nc-nd",
+    "taxonId": 41850,
+    "taxonName": "Lutra lutra",
+    "source": "https://www.inaturalist.org/photos/150213353"
+  },
   "eurasian-scops-owl-fledgling": {
     "attribution": "(c) naturpel, some rights reserved (CC BY-NC), uploaded by naturpel",
     "license": "cc-by-nc",
@@ -222,6 +236,13 @@
     "taxonId": 2191,
     "taxonName": "Merops apiaster",
     "source": "https://www.inaturalist.org/photos/70043412"
+  },
+  "european-cat-snake-juvenile": {
+    "attribution": "(c) Paolo Mazzei, some rights reserved (CC BY-NC), uploaded by Paolo Mazzei",
+    "license": "cc-by-nc",
+    "taxonId": 64078,
+    "taxonName": "Telescopus fallax",
+    "source": "https://www.inaturalist.org/photos/29831712"
   },
   "european-goldfinch-fledgling": {
     "attribution": "(c) Antti Henttonen, some rights reserved (CC BY-NC), uploaded by Antti Henttonen",
@@ -454,6 +475,13 @@
     "taxonName": "Chalcides ocellatus",
     "source": "https://www.inaturalist.org/photos/249854786"
   },
+  "peloponnese-slow-worm-juvenile": {
+    "attribution": "(c) Benny Trapp, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "taxonId": 145894,
+    "taxonName": "Anguis cephallonica",
+    "source": "https://www.inaturalist.org/photos/182852"
+  },
   "pine-marten-juvenile": {
     "attribution": "(c) tpa63, some rights reserved (CC BY-NC)",
     "license": "cc-by-nc",
@@ -467,6 +495,20 @@
     "taxonId": 40364,
     "taxonName": "Pipistrellus pipistrellus",
     "source": "https://www.inaturalist.org/photos/6156906"
+  },
+  "red-breasted-goose-juvenile": {
+    "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+    "license": "cc-by",
+    "taxonId": 7102,
+    "taxonName": "Branta ruficollis",
+    "source": "https://www.inaturalist.org/photos/94321119"
+  },
+  "red-deer-fawn-nestling": {
+    "attribution": "(c) Jon J. Laysell, some rights reserved (CC BY-NC), uploaded by Jon J. Laysell",
+    "license": "cc-by-nc",
+    "taxonId": 204113,
+    "taxonName": "Cervus elaphus",
+    "source": "https://www.inaturalist.org/photos/25186445"
   },
   "red-fox-kit-juvenile": {
     "attribution": "(c) Joanne Muis Redwood, some rights reserved (CC BY-NC), uploaded by Joanne Muis Redwood",
@@ -530,6 +572,13 @@
     "taxonId": 74890,
     "taxonName": "Physeter macrocephalus",
     "source": "https://www.inaturalist.org/photos/255460036"
+  },
+  "starred-agama-juvenile": {
+    "attribution": "(c) joseproma, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "taxonId": 1424710,
+    "taxonName": "Laudakia stellio",
+    "source": "https://www.inaturalist.org/photos/284040168"
   },
   "stone-marten-kit-juvenile": {
     "attribution": "(c) janconl, some rights reserved (CC BY-NC-SA), uploaded by janconl",

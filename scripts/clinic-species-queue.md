@@ -117,8 +117,8 @@ rules) so the list never runs dry.
 - [!] normal | marine | Common Minke Whale | juvenile (calf) — not a realistic Greek rescue-centre patient; no resident Mediterranean population, with only one or two historical stranding records in Greece ever (same issue as the Long-finned Pilot Whale entry above)
 - [x] normal | bird | European Goldfinch | fledgling
 - [x] normal | mammal | European Wildcat | juvenile
-- [ ] rare | mammal | Eurasian Otter | juvenile
-- [ ] rare | bird | African Penguin | juvenile
+- [x] rare | mammal | Eurasian Otter | juvenile
+- [!] rare | bird | African Penguin | juvenile — no reliable Greek name found (no Greek Wikipedia article, no Greek zoo/ornithological source found for this non-native species)
 
 ## Week of 2026-12-16
 
@@ -127,7 +127,7 @@ rules) so the list never runs dry.
 - [x] normal | bird | European Serin | fledgling
 - [x] normal | mammal | Least Weasel | juvenile
 - [x] normal | mammal | European Mole | juvenile
-- [ ] rare | bird | Red-breasted Goose | juvenile
+- [x] rare | bird | Red-breasted Goose | juvenile
 - [ ] rare | marine | Hawksbill Sea Turtle | nestling (hatchling)
 
 ## Week of 2026-12-23
@@ -136,16 +136,46 @@ rules) so the list never runs dry.
 - [x] normal | reptile | Eurasian Blind Snake | juvenile
 - [x] normal | marine | Cuvier's Beaked Whale | juvenile (calf)
 - [x] normal | bird | Common Chaffinch | fledgling
-- [ ] normal | mammal | Red Deer | nestling (fawn)
+- [x] normal | mammal | Red Deer | nestling (fawn)
 - [ ] rare | bird | Cinereous Vulture | juvenile
 - [ ] rare | mammal | Mountain Gorilla | nestling (infant)
 
 ## Week of 2026-12-30
 
-- [ ] normal | reptile | Peloponnese Slow Worm | juvenile
-- [ ] normal | reptile | Starred Agama | juvenile
-- [ ] normal | reptile | European Cat Snake | juvenile
-- [ ] normal | bird | Cirl Bunting | fledgling
+- [x] normal | reptile | Peloponnese Slow Worm | juvenile
+- [x] normal | reptile | Starred Agama | juvenile
+- [x] normal | reptile | European Cat Snake | juvenile
+- [x] normal | bird | Cirl Bunting | fledgling
 - [ ] normal | mammal | Lesser White-toothed Shrew | juvenile
 - [ ] rare | marine | Pygmy Sperm Whale | juvenile (calf)
 - [ ] rare | reptile | Komodo Dragon | juvenile
+
+## Week of 2027-01-06
+
+- [ ] normal | reptile | Ottoman Viper | juvenile
+- [ ] normal | reptile | Eastern Montpellier Snake | juvenile
+- [ ] normal | mammal | Northern White-breasted Hedgehog | juvenile
+- [ ] normal | mammal | Eurasian Water Shrew | juvenile
+- [ ] normal | bird | Eurasian Treecreeper | fledgling
+- [ ] rare | marine | Leatherback Sea Turtle | nestling (hatchling)
+- [ ] rare | mammal | Grevy's Zebra | juvenile (foal)
+
+## Week of 2027-01-13
+
+- [ ] normal | reptile | Greek Meadow Viper | juvenile
+- [ ] normal | reptile | Anatolian Worm Lizard | juvenile
+- [ ] normal | mammal | Forest Dormouse | juvenile
+- [ ] normal | mammal | Lesser Horseshoe Bat | juvenile
+- [ ] normal | bird | Calandra Lark | fledgling
+- [ ] rare | mammal | European Souslik | juvenile
+- [ ] rare | marine | Vaquita | juvenile (calf)
+
+## Week of 2027-01-20
+
+- [ ] normal | reptile | Balkan Adder | juvenile
+- [ ] normal | mammal | European Free-tailed Bat | juvenile
+- [ ] normal | mammal | Savi's Pipistrelle | juvenile
+- [ ] normal | bird | Sardinian Warbler | fledgling
+- [ ] normal | bird | Black Redstart | fledgling
+- [ ] rare | bird | Saker Falcon | juvenile
+- [ ] rare | mammal | Sumatran Tiger | juvenile (cub)
