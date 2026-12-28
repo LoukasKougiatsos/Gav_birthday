@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "source": "athinorama.gr/theatre/guide and /theatre/guide/premieres - refreshed weekly by a scheduled agent, see DEPLOY.md",
   "shows": [
     {
@@ -165,19 +165,6 @@
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/56/56a8aaa7627c43975c21dddc3b842904__DSC0158.jpg?quality=81&404=default&v=4"
     },
     {
-      "id": "to-mystirio-tis-irma-vep-2026",
-      "addedAt": "2026-12-21",
-      "title": "Το μυστήριο της Ίρμα Βεπ",
-      "venue": "Ζίνα",
-      "scheduleText": "Κυρ., Τετ. 7.30 μ.μ., Παρ. 9 μ.μ., Σάβ. 6 μ.μ./9 μ.μ.",
-      "priceText": "€ 25-17",
-      "until": "Σε εξέλιξη",
-      "status": "running",
-      "note": "Κλασική αμερικανική κωμωδία-πάστιχο όπου δύο ηθοποιοί ενσαρκώνουν όλους τους ρόλους με αστραπιαίες αλλαγές ενδυμασίας - μικρή σκηνή, αξίζει να κλείσεις θέση έγκαιρα.",
-      "ticketUrl": "https://www.more.com/theater/to-mystirio-tis-irma-bep",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/f1/f1a9375fd837ba1533e4ac9f13f967c5_irma_v_00056b.jpg?quality=81&404=default&v=4"
-    },
-    {
       "id": "ena-mikro-mythistorima-2026",
       "addedAt": "2026-12-21",
       "title": "Ένα μικρό μυθιστόρημα",
@@ -191,17 +178,43 @@
       "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/2c/2cb5f0c3930b10ed7f3690c24626316e_novel_image_00001.jpg?quality=81&404=default&v=4"
     },
     {
-      "id": "o-guros-tou-kosmou-se-80-imeres-2026",
-      "addedAt": "2026-12-21",
-      "title": "Ο γύρος του κόσμου σε 80 ημέρες",
-      "venue": "Μέγαρο Μουσικής",
-      "scheduleText": "Παρ. 18 & 25/12, Δευ. 21 & 28/12, Τρ. 22 & 29/12, Τετ. 23 & 30/12 (3 μ.μ./7 μ.μ.), Σάβ. 19 & 26/12 (12 μ.), Κυρ. 20 & 27/12 (5 μ.μ.)",
-      "priceText": "€ 70-18",
-      "until": "Έως 30/12",
+      "id": "1984-dipylon-2026",
+      "addedAt": "2026-12-28",
+      "title": "1984",
+      "venue": "Δίπυλον",
+      "scheduleText": "Παρ. 27/3, 3/4, Σάβ. 28/3, 4/4, 9 μ.μ., Κυρ. 29/3, 5/4, 7 μ.μ.",
+      "priceText": "€ 20-16",
+      "until": "Σε εξέλιξη",
       "status": "running",
-      "note": "Μπαλέτο εμπνευσμένο από τον Ιούλιο Βερν σε γιορτινή παραγωγή στο Μέγαρο Μουσικής - κλείνει στις 30/12, οπότε κλείσε θέση πριν τελειώσουν οι παραστάσεις των γιορτών.",
-      "ticketUrl": "https://www.more.com/theater/o-gyros-tou-kosmou-se-80-imeres-1",
-      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/7e/7eca4d62b990d3affa3ce588ac784c1f_ΜΜΑ-26-27-Around-the-world-in80days-KVs5.jpg?quality=81&404=default&v=4"
+      "note": "Το εμβληματικό δυστοπικό μυθιστόρημα του Όργουελ σε σκηνοθεσία και ερμηνεία του Γ. Παπαγεωργίου, με ζωντανή μουσική επί σκηνής - από τις πιο επιδοκιμασμένες παραστάσεις της σεζόν.",
+      "ticketUrl": "https://www.more.com/theater/1984-george-orwell-athina",
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/12/122117852cb14145921b5beadeda883b.jpg?quality=81&404=default&v=4"
+    },
+    {
+      "id": "anthropoi-kai-pontikia-2026",
+      "addedAt": "2026-12-28",
+      "title": "Άνθρωποι και ποντίκια",
+      "venue": "Cartel Τεχνοχώρος",
+      "scheduleText": "Πέμ.-Κυρ. 9 μ.μ.",
+      "priceText": "€ 25-15",
+      "until": "Έως 17/1",
+      "status": "running",
+      "note": "Η πολυβραβευμένη, ωμή μεταφορά του κλασικού μυθιστορήματος του Στάινμπεκ από την ομάδα Cartel, σε σκηνοθεσία Β. Μπισμπίκη.",
+      "ticketUrl": "https://www.more.com/theater/anthropoi-kai-pontikia-tou-tzon-stainmpek",
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/d2/d2083b24db9d4d5f91d38dc47ad0c8bc.jpg?quality=81&404=default&v=4"
+    },
+    {
+      "id": "amlet-veaki-2026",
+      "addedAt": "2026-12-28",
+      "title": "Άμλετ",
+      "venue": "Βεάκη",
+      "scheduleText": "Παρ. 9 μ.μ., Σάβ.-Κυρ. 6 μ.μ./9 μ.μ., Τετ. 7 μ.μ.",
+      "priceText": "€ 30-18",
+      "until": "Σε εξέλιξη",
+      "status": "running",
+      "note": "Φρέσκια σκηνική εκδοχή του πιο διάσημου ήρωα του Σαίξπηρ, σε σκηνοθεσία Δ. Καρατζά - άνοιξε πριν λίγες μέρες, κλείσε θέση νωρίς πριν γεμίσει.",
+      "ticketUrl": "https://www.more.com/theater/amlet-1",
+      "posterUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/40/40b6185123a6a8451b1827813cdd6b8e___ΑΜΛΕΤ - Θέατρο ΒΕΑΚΗ_00793 (1).jpg?quality=81&404=default&v=4"
     }
   ]
 }
