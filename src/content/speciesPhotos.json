@@ -90,6 +90,13 @@
     "taxonName": "Mauremys rivulata",
     "source": "https://www.inaturalist.org/photos/12596407"
   },
+  "cinereous-vulture-juvenile": {
+    "attribution": "(c) rociomar, some rights reserved (CC BY-NC)",
+    "license": "cc-by-nc",
+    "taxonId": 5382,
+    "taxonName": "Aegypius monachus",
+    "source": "https://www.inaturalist.org/photos/192396793"
+  },
   "cirl-bunting-fledgling": {
     "attribution": "(c) Paco Gómez, some rights reserved (CC BY-SA)",
     "license": "cc-by-sa",
@@ -160,6 +167,13 @@
     "taxonName": "Natrix tessellata",
     "source": "https://www.inaturalist.org/photos/333571124"
   },
+  "eastern-montpellier-snake-juvenile": {
+    "attribution": "(c) Gert Jan Verspui, some rights reserved (CC BY-NC), uploaded by Gert Jan Verspui",
+    "license": "cc-by-nc",
+    "taxonId": 29450,
+    "taxonName": "Malpolon insignitus",
+    "source": "https://www.inaturalist.org/photos/61072563"
+  },
   "edible-dormouse-juvenile": {
     "attribution": "(c) Martin Grimm, some rights reserved (CC BY-NC), uploaded by Martin Grimm",
     "license": "cc-by-nc",
@@ -222,6 +236,13 @@
     "taxonId": 20244,
     "taxonName": "Otus scops",
     "source": "https://www.inaturalist.org/photos/32019292"
+  },
+  "eurasian-treecreeper-fledgling": {
+    "attribution": "(c) Leonid, some rights reserved (CC BY-NC), uploaded by Leonid",
+    "license": "cc-by-nc",
+    "taxonId": 7450,
+    "taxonName": "Certhia familiaris",
+    "source": "https://www.inaturalist.org/photos/353776251"
   },
   "european-badger-juvenile": {
     "attribution": "(c) caroline legg, some rights reserved (CC BY)",
@@ -328,6 +349,13 @@
     "taxonName": "Canis aureus",
     "source": "https://www.inaturalist.org/photos/12400254"
   },
+  "greek-meadow-viper-juvenile": {
+    "attribution": "(c) Szabolcs Márton, some rights reserved (CC BY-NC), uploaded by Szabolcs Márton",
+    "license": "cc-by-nc",
+    "taxonId": 558958,
+    "taxonName": "Vipera graeca",
+    "source": "https://www.inaturalist.org/photos/447389499"
+  },
   "greek-tortoise-juvenile": {
     "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
     "license": "cc-by-nc",
@@ -348,6 +376,13 @@
     "taxonId": 43128,
     "taxonName": "Lepus europaeus",
     "source": "https://www.inaturalist.org/photos/1843520"
+  },
+  "hawksbill-turtle-hatchling": {
+    "attribution": "(c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.",
+    "license": "cc-by-nc",
+    "taxonId": 39672,
+    "taxonName": "Eretmochelys imbricata",
+    "source": "https://www.inaturalist.org/photos/243369264"
   },
   "hedgehog-juvenile": {
     "attribution": "(c) Michael Gäbler, some rights reserved (CC BY-SA)",
@@ -404,6 +439,13 @@
     "taxonId": 74011,
     "taxonName": "Zamenis situla",
     "source": "https://www.inaturalist.org/photos/61069105"
+  },
+  "lesser-white-toothed-shrew-juvenile": {
+    "attribution": "(c) Oleg, some rights reserved (CC BY-NC), uploaded by Oleg",
+    "license": "cc-by-nc",
+    "taxonId": 46631,
+    "taxonName": "Crocidura suaveolens",
+    "source": "https://www.inaturalist.org/photos/181858950"
   },
   "little-egret-juvenile": {
     "attribution": "(c) Bengt Nyman, some rights reserved (CC BY)",
@@ -467,6 +509,13 @@
     "taxonId": 33602,
     "taxonName": "Tarentola mauritanica",
     "source": "https://www.inaturalist.org/photos/122821734"
+  },
+  "northern-white-breasted-hedgehog-juvenile": {
+    "attribution": "(c) Aleksandr Popov / Александр Попов, some rights reserved (CC BY-NC), uploaded by Aleksandr Popov / Александр Попов",
+    "license": "cc-by-nc",
+    "taxonId": 43048,
+    "taxonName": "Erinaceus roumanicus",
+    "source": "https://www.inaturalist.org/photos/59399520"
   },
   "ocellated-skink-juvenile": {
     "attribution": "(c) Mason Salem, niektoré práva vyhradené (CC BY-NC), uploaded by Mason Salem",

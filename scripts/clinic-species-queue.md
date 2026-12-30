@@ -128,7 +128,7 @@ rules) so the list never runs dry.
 - [x] normal | mammal | Least Weasel | juvenile
 - [x] normal | mammal | European Mole | juvenile
 - [x] rare | bird | Red-breasted Goose | juvenile
-- [ ] rare | marine | Hawksbill Sea Turtle | nestling (hatchling)
+- [x] rare | marine | Hawksbill Sea Turtle | nestling (hatchling)
 
 ## Week of 2026-12-23
 
@@ -137,7 +137,7 @@ rules) so the list never runs dry.
 - [x] normal | marine | Cuvier's Beaked Whale | juvenile (calf)
 - [x] normal | bird | Common Chaffinch | fledgling
 - [x] normal | mammal | Red Deer | nestling (fawn)
-- [ ] rare | bird | Cinereous Vulture | juvenile
+- [x] rare | bird | Cinereous Vulture | juvenile
 - [ ] rare | mammal | Mountain Gorilla | nestling (infant)
 
 ## Week of 2026-12-30
@@ -146,23 +146,23 @@ rules) so the list never runs dry.
 - [x] normal | reptile | Starred Agama | juvenile
 - [x] normal | reptile | European Cat Snake | juvenile
 - [x] normal | bird | Cirl Bunting | fledgling
-- [ ] normal | mammal | Lesser White-toothed Shrew | juvenile
+- [x] normal | mammal | Lesser White-toothed Shrew | juvenile
 - [ ] rare | marine | Pygmy Sperm Whale | juvenile (calf)
 - [ ] rare | reptile | Komodo Dragon | juvenile
 
 ## Week of 2027-01-06
 
-- [ ] normal | reptile | Ottoman Viper | juvenile
-- [ ] normal | reptile | Eastern Montpellier Snake | juvenile
-- [ ] normal | mammal | Northern White-breasted Hedgehog | juvenile
-- [ ] normal | mammal | Eurasian Water Shrew | juvenile
-- [ ] normal | bird | Eurasian Treecreeper | fledgling
+- [!] normal | reptile | Ottoman Viper | juvenile — portrait kept leaving an enclosed white gap between coils after 3 attempts
+- [x] normal | reptile | Eastern Montpellier Snake | juvenile
+- [x] normal | mammal | Northern White-breasted Hedgehog | juvenile
+- [!] normal | mammal | Eurasian Water Shrew | juvenile — no reliable Greek common name found (absent from Greek Wikipedia and from Greek-language searches; only the unrelated Neomys anomalus name turned up)
+- [x] normal | bird | Eurasian Treecreeper | fledgling
 - [ ] rare | marine | Leatherback Sea Turtle | nestling (hatchling)
 - [ ] rare | mammal | Grevy's Zebra | juvenile (foal)
 
 ## Week of 2027-01-13
 
-- [ ] normal | reptile | Greek Meadow Viper | juvenile
+- [x] normal | reptile | Greek Meadow Viper | juvenile
 - [ ] normal | reptile | Anatolian Worm Lizard | juvenile
 - [ ] normal | mammal | Forest Dormouse | juvenile
 - [ ] normal | mammal | Lesser Horseshoe Bat | juvenile
